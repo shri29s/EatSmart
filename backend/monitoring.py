@@ -8,9 +8,11 @@ import json
 import logging
 import time
 from typing import Any, Callable, TypeVar
-from uuid import uuid4
+from uuid import NAMESPACE_OID, uuid4, uuid5
 
-from database import LlmCall, UserLlmDaily
+from sqlalchemy import delete, select
+
+from database import LlmCall, ReceiptItemRow, UserLlmDaily
 
 T = TypeVar("T")
 
@@ -181,3 +183,92 @@ def tracked_llm_call(
                 error=f"{type(exc).__name__}: {exc}"[:1000],
             )
         raise
+
+
+def sync_receipt_items(
+    db: Any,
+    *,
+    receipt_id: str,
+    user_id: str,
+    items: list[Any],
+    corrected_ids: set[str] | None = None,
+    reset_corrections: bool = False,
+    created_at: datetime | None = None,
+) -> None:
+    """Sync receipt items into receipt_items for Metabase product and pipeline-quality dashboards."""
+    corrected = corrected_ids or set()
+    existing_rows = {
+        row.id: row
+        for row in db.scalars(select(ReceiptItemRow).where(ReceiptItemRow.receipt_id == receipt_id))
+    }
+    row_ids = {item.id: str(uuid5(NAMESPACE_OID, f"{receipt_id}:{item.id}")) for item in items}
+    current_ids = set(row_ids.values())
+    removed_ids = set(existing_rows) - current_ids
+    if removed_ids:
+        db.execute(
+            delete(ReceiptItemRow).where(
+                ReceiptItemRow.receipt_id == receipt_id,
+                ReceiptItemRow.id.in_(removed_ids),
+            )
+        )
+
+    now = created_at or datetime.now(timezone.utc)
+    for item in items:
+        row_id = row_ids[item.id]
+        existing = existing_rows.get(row_id)
+        was_corrected = False if (reset_corrections or existing is None) else existing.user_corrected
+        is_corrected = was_corrected or (item.id in corrected)
+        values = {
+            "receipt_id": receipt_id,
+            "user_id": user_id,
+            "raw_name": str(getattr(item, "raw_name", "") or item.name)[:500],
+            "name": str(item.name)[:200],
+            "category": getattr(item, "category", None),
+            "quantity": float(item.quantity),
+            "unit": str(item.unit)[:20],
+            "price": item.price,
+            "match_id": str(item.match_id) if item.match_id is not None else None,
+            "match_confidence": item.match_confidence,
+            "user_corrected": is_corrected,
+            "score": item.score,
+            "bucket": str(item.bucket)[:20],
+        }
+        if existing is None:
+            db.add(ReceiptItemRow(id=row_id, created_at=now, **values))
+        else:
+            for field, val in values.items():
+                setattr(existing, field, val)
+
+
+def backfill_receipt_items(db: Any) -> int:
+    """Populate receipt_items from existing receipts.data rows; returns count of receipts synced."""
+    from database import FoodCache, Receipt
+    from food_matching import cache_key
+    from schemas import ReceiptOut
+
+    user_corrections: dict[str, int | None] = {}
+    for entry in db.scalars(select(FoodCache).where(FoodCache.query.like("v3:user:%"))):
+        if entry.foods and isinstance(entry.foods[0], dict):
+            meta = entry.foods[0].get("_cache") or {}
+            if meta.get("method") == "user_correction":
+                user_corrections[entry.query] = meta.get("selected_id")
+
+    synced = 0
+    for row in db.scalars(select(Receipt)):
+        parsed = ReceiptOut.model_validate(row.data)
+        corrected_ids = {
+            item.id
+            for item in parsed.items
+            if (key := cache_key(item.name, owner=row.user_id)) in user_corrections
+            and user_corrections[key] == item.match_id
+        }
+        sync_receipt_items(
+            db,
+            receipt_id=row.id,
+            user_id=row.user_id,
+            items=parsed.items,
+            corrected_ids=corrected_ids,
+            created_at=datetime.combine(parsed.purchased_at, datetime.min.time(), tzinfo=timezone.utc),
+        )
+        synced += 1
+    return synced

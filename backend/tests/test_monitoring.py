@@ -141,3 +141,165 @@ def test_submit_receipt_with_fk_enforcement_persists_llm_call(monkeypatch):
     finally:
         application.app.dependency_overrides.clear()
         engine.dispose()
+
+
+def test_receipt_lifecycle_syncs_receipt_items(monkeypatch):
+    from fastapi.testclient import TestClient
+    from sqlalchemy import event
+    from sqlalchemy.pool import StaticPool
+    import app as application
+    import mvp
+    from authentication import current_user
+    from database import session
+
+    engine = create_engine("sqlite://", connect_args={"check_same_thread": False}, poolclass=StaticPool)
+    @event.listens_for(engine, "connect")
+    def _fk_on(dbapi_conn, _):
+        dbapi_conn.execute("PRAGMA foreign_keys=ON")
+
+    Base.metadata.create_all(engine)
+    factory = sessionmaker(engine, expire_on_commit=False)
+    with factory() as db:
+        db.add(Plan(id="free", name="Free"))
+        db.commit()
+
+    def db_dep():
+        with factory() as db:
+            yield db
+
+    monkeypatch.setattr(application, "engine", engine)
+    monkeypatch.setenv("GROQ_API", "test-key")
+    monkeypatch.setattr(
+        mvp.client.chat.completions,
+        "create",
+        lambda **kwargs: SimpleNamespace(
+            choices=[SimpleNamespace(finish_reason="stop", message=SimpleNamespace(content='{"items": [{"raw_name": "APPLE 1KG", "name": "Apple", "qty": 1, "unit": "kg", "amount": 100}, {"raw_name": "SODA", "name": "Soda", "qty": 1, "unit": "pcs", "amount": 40}], "net_amount": 140, "total_items": 2}'))],
+            usage=SimpleNamespace(prompt_tokens=10, completion_tokens=5),
+        ),
+    )
+
+    async def search(name):
+        if name.lower() == "apple":
+            return [
+                {"id": 1, "name": "Apple, raw", "confidence": 0.92, "nutrients": {"energy_kj": 218, "sugars_g": 10, "sat_fat_g": 0, "sodium_mg": 1, "fiber_g": 2.4, "protein_g": 0.3}},
+                {"id": 2, "name": "Apple juice", "confidence": 0.70, "nutrients": {"energy_kj": 190, "sugars_g": 11, "sat_fat_g": 0, "sodium_mg": 4, "fiber_g": 0.2, "protein_g": 0.1}},
+            ]
+        return [{"id": 3, "name": "Cola", "confidence": 0.55, "nutrients": {"energy_kj": 180, "sugars_g": 10.6, "sat_fat_g": 0, "sodium_mg": 4, "fiber_g": 0, "protein_g": 0}}]
+
+    monkeypatch.setattr(mvp, "search_foods", search)
+
+    application.app.dependency_overrides[session] = db_dep
+    application.app.dependency_overrides[current_user] = lambda: "alice"
+    try:
+        with TestClient(application.app) as client:
+            resp = client.post("/receipts", json={"raw_ocr_text": "APPLE 1KG 100\nSODA 40", "purchased_at": "2026-12-03"})
+            assert resp.status_code == 201
+            data = resp.json()
+            rid = data["id"]
+            apple_id, soda_id = data["items"][0]["id"], data["items"][1]["id"]
+
+            with factory() as db:
+                rows = {r.name: r for r in db.scalars(select(ReceiptItemRow).where(ReceiptItemRow.receipt_id == rid))}
+                assert set(rows) == {"Apple", "Soda"}
+                assert rows["Apple"].match_id == "1"
+                assert rows["Apple"].match_confidence == pytest.approx(0.92)
+                assert rows["Apple"].user_corrected is False
+                assert rows["Soda"].match_confidence == pytest.approx(0.55)
+                assert rows["Soda"].user_corrected is False
+
+            # Confirm: keep Apple unchanged, remove Soda, add Banana.
+            confirm_resp = client.put(
+                f"/receipts/{rid}/items",
+                json={
+                    "items": [
+                        {"id": apple_id, "name": "Apple", "raw_name": "APPLE 1KG", "quantity": 1, "unit": "kg", "price": 100},
+                        {"name": "Banana", "raw_name": "BANANA", "quantity": 2, "unit": "pcs", "price": 30},
+                    ]
+                },
+            )
+            assert confirm_resp.status_code == 200
+
+            with factory() as db:
+                rows = {r.name: r for r in db.scalars(select(ReceiptItemRow).where(ReceiptItemRow.receipt_id == rid))}
+                assert set(rows) == {"Apple", "Banana"}
+                assert rows["Apple"].user_corrected is False
+                assert rows["Banana"].user_corrected is True
+
+            # Match: override Apple's food match -> marks Apple as user_corrected.
+            match_resp = client.post(f"/receipts/{rid}/items/{apple_id}/match", json={"food_id": 2})
+            assert match_resp.status_code == 200
+
+            with factory() as db:
+                rows = {r.name: r for r in db.scalars(select(ReceiptItemRow).where(ReceiptItemRow.receipt_id == rid))}
+                assert rows["Apple"].match_id == "2"
+                assert rows["Apple"].match_confidence == pytest.approx(0.70)
+                assert rows["Apple"].user_corrected is True
+                assert rows["Banana"].user_corrected is True
+    finally:
+        application.app.dependency_overrides.clear()
+        engine.dispose()
+
+
+def test_backfill_receipt_items():
+    from database import FoodCache, Receipt
+    from food_matching import cache_key
+    from monitoring import backfill_receipt_items
+
+    engine = create_engine("sqlite:///:memory:")
+    Base.metadata.create_all(engine)
+    SessionLocal = sessionmaker(engine, expire_on_commit=False)
+
+    with SessionLocal() as db:
+        db.add(User(id="u1"))
+        db.add(
+            FoodCache(
+                query=cache_key("Milk", owner="u1"),
+                foods=[{"id": 10, "_cache": {"method": "user_correction", "selected_id": 10}}],
+            )
+        )
+        db.add(
+            Receipt(
+                id="r1",
+                user_id="u1",
+                data={
+                    "id": "r1",
+                    "raw_ocr_text": "Milk 50",
+                    "store_name": "Grocery receipt",
+                    "currency": "INR",
+                    "purchased_at": "2026-12-01",
+                    "status": "scored",
+                    "items": [
+                        {
+                            "id": "item-1",
+                            "name": "Milk",
+                            "raw_name": "MILK 1L",
+                            "quantity": 1,
+                            "unit": "l",
+                            "price": 50,
+                            "suggestions": [],
+                            "match_id": 10,
+                            "match_confidence": 0.88,
+                            "score": 75.0,
+                            "bucket": "healthy",
+                            "allergen_warnings": [],
+                        }
+                    ],
+                    "score": 75.0,
+                },
+            )
+        )
+        db.commit()
+
+        count = backfill_receipt_items(db)
+        db.commit()
+        assert count == 1
+
+        rows = list(db.scalars(select(ReceiptItemRow)))
+        assert len(rows) == 1
+        assert rows[0].receipt_id == "r1"
+        assert rows[0].name == "Milk"
+        assert rows[0].match_id == "10"
+        assert rows[0].match_confidence == pytest.approx(0.88)
+        assert rows[0].score == pytest.approx(75.0)
+        assert rows[0].bucket == "healthy"
+        assert rows[0].user_corrected is True

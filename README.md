@@ -33,8 +33,6 @@ flowchart LR
 
 ## Screenshots & Previews
 
-> **Note:** Replace the placeholder paths in [`docs/images/`](./docs/images) with your actual screenshots before or after pushing to GitHub.
-
 ### Mobile App (`app/`)
 
 | Home & Monthly Spend | OCR Scan & Item Review |

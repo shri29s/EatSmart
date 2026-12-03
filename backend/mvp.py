@@ -19,7 +19,7 @@ from nutrient_score import score_items
 from groq_api import client
 from prompts import EXTRACTION_PROMPT
 from utils import find_date
-from monitoring import llm_context, tracked_llm_call
+from monitoring import llm_context, sync_receipt_items, tracked_llm_call
 
 router = APIRouter()
 logger = logging.getLogger(__name__)
@@ -228,6 +228,7 @@ def submit(body: SubmitReceipt, uid: str = Depends(current_user), db: DbSession 
         match_items(result, db, uid)
         apply_scores(result, Profile(**user.profile) if user.profile else None)
     row.data = result.model_dump(mode="json")
+    sync_receipt_items(db, receipt_id=receipt_id, user_id=uid, items=result.items)
     db.commit()
     return result
 
@@ -259,6 +260,7 @@ def reextract(receipt_id: str, uid: str = Depends(current_user), db: DbSession =
     user = get_user(db, uid)
     apply_scores(result, Profile(**user.profile) if user.profile else None)
     row.data = result.model_dump(mode="json")
+    sync_receipt_items(db, receipt_id=receipt_id, user_id=uid, items=result.items, reset_corrections=True)
     db.commit()
     return result
 
@@ -309,7 +311,7 @@ def confirm(receipt_id: str, body: Review, uid: str = Depends(current_user), db:
     user = get_user(db, uid)
     result = ReceiptOut.model_validate(row.data)
     previous = {i.id: i for i in result.items}
-    updated, seen = [], set()
+    updated, seen, corrected_ids = [], set(), set()
     for incoming in body.items:
         if incoming.id is not None and (incoming.id not in previous or incoming.id in seen):
             raise HTTPException(422, "Receipt item is missing or duplicated. Reopen the receipt and try again.")
@@ -317,15 +319,25 @@ def confirm(receipt_id: str, body: Review, uid: str = Depends(current_user), db:
         old = previous.get(incoming.id)
         values = incoming.model_dump(exclude={"id"})
         if old and old.match_id is not None and old.name.casefold() == incoming.name.casefold() and old.unit == incoming.unit:
-            updated.append(old.model_copy(update=values))
+            item = old.model_copy(update=values)
         else:
-            updated.append(Item(**values, id=incoming.id or str(uuid4())))
+            item = Item(**values, id=incoming.id or str(uuid4()))
+        if (
+            old is None
+            or old.name.casefold() != incoming.name.casefold()
+            or old.unit != incoming.unit
+            or old.quantity != incoming.quantity
+            or old.price != incoming.price
+        ):
+            corrected_ids.add(item.id)
+        updated.append(item)
     result.items = updated
     if body.purchased_at is not None:
         result.purchased_at = body.purchased_at
     match_items(result, db, uid)
     apply_scores(result, Profile(**user.profile) if user.profile else None)
     row.data = result.model_dump(mode="json")
+    sync_receipt_items(db, receipt_id=receipt_id, user_id=uid, items=result.items, corrected_ids=corrected_ids)
     db.commit()
     return result
 
@@ -348,6 +360,7 @@ def match(receipt_id: str, item_id: str, body: Match, uid: str = Depends(current
     user = get_user(db, uid)
     apply_scores(result, Profile(**user.profile) if user.profile else None)
     row.data = result.model_dump(mode="json")
+    sync_receipt_items(db, receipt_id=receipt_id, user_id=uid, items=result.items, corrected_ids={item_id})
     db.commit()
     return result
 
