@@ -1,0 +1,14 @@
+.venv/
+.uv-cache/
+.pytest_cache/
+__pycache__/
+.env
+.env.*
+*.db
+*.log
+logs/
+experiments/
+Datasource/
+Data/
+*service-account*.json
+*firebase-adminsdk*.json

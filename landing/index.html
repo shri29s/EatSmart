@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EatSmart — Grocery Receipt &amp; Nutrition Companion</title>
+  <meta
+    name="description"
+    content="Turn grocery receipts into clear nutrition scores, allergen alerts, and spending insights with on-device OCR."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23183E32'/%3E%3Cpath d='M20 42c0-13 10-22 24-22 0 14-9 24-22 24h-2v-2z' fill='%23D8EC9C'/%3E%3Cpath d='M22 42c4-7 10-12 18-16' stroke='%23183E32' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"
+  />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="EatSmart home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+            <path
+              d="M5 19C5 10.5 11.5 5 19 5c0 7.5-5.5 14-14 14Z"
+              fill="currentColor"
+            />
+            <path
+              d="M6.5 17.5C9.5 13.5 13 10.5 17 8.5"
+              stroke="#183E32"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-name">EatSmart</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#how-it-works">How it works</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#features">Features</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#download">Get the app</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Grocery Receipt Companion · iOS &amp; Android</span>
+          <h1>Know what’s in your basket before it hits your plate.</h1>
+          <p class="lead">
+            EatSmart scans your grocery receipts on-device, matches each item to verified
+            nutrition data, flags possible allergens, and tracks your monthly food spend —
+            all in one calm, private ledger.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#download">Download EatSmart</a>
+            <a class="btn btn-secondary" href="#screenshots">Preview app screens</a>
+          </div>
+
+          <ul class="hero-metrics" aria-label="Key highlights">
+            <li>
+              <span class="metric-value">On-device</span>
+              <span class="metric-label">ML Kit OCR scanning</span>
+            </li>
+            <li>
+              <span class="metric-value">Per 100g</span>
+              <span class="metric-label">Personalized scoring</span>
+            </li>
+            <li>
+              <span class="metric-value">₹ Spend</span>
+              <span class="metric-label">Weekly &amp; monthly shares</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-stage">
+            <div class="phone-frame phone-hero">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <img
+                  src="screenshots/hero-home.png"
+                  alt="EatSmart mobile app home screen showing monthly spending and recent receipt scores"
+                  class="screenshot-img"
+                  onload="this.parentElement.classList.add('has-image')"
+                  onerror="this.style.display='none'"
+                />
+                <div class="placeholder-ui">
+                  <div class="ph-topbar">
+                    <span class="ph-tag">HOME</span>
+                    <span class="ph-pill">Sample Basket</span>
+                  </div>
+                  <div class="ph-card ph-card-accent">
+                    <span class="ph-kicker">THIS MONTH</span>
+                    <strong class="ph-big">₹4,820</strong>
+                    <span class="ph-sub">6 receipts · 78 avg score</span>
+                  </div>
+                  <div class="ph-receipt-row">
+                    <div>
+                      <strong>FreshMart Groceries</strong>
+                      <span>12 items · Today</span>
+                    </div>
+                    <span class="score-chip healthy">82 · Healthy</span>
+                  </div>
+                  <div class="ph-receipt-row">
+                    <div>
+                      <strong>Daily Corner Store</strong>
+                      <span>7 items · 3d ago</span>
+                    </div>
+                    <span class="score-chip moderate">56 · Moderate</span>
+                  </div>
+                  <div class="ph-placeholder-badge">
+                    <span>Screenshot Placeholder</span>
+                    <code>screenshots/hero-home.png</code>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating receipt slip accent -->
+            <aside class="receipt-slip" aria-label="Sample receipt score summary">
+              <div class="slip-header">
+                <span>RECEIPT #042</span>
+                <span>100G BASIS</span>
+              </div>
+              <div class="slip-line">
+                <span>Rolled Oats 1kg</span>
+                <span class="dot healthy">88</span>
+              </div>
+              <div class="slip-line">
+                <span>Greek Yogurt</span>
+                <span class="dot healthy">81</span>
+              </div>
+              <div class="slip-line">
+                <span>Choco Biscuits</span>
+                <span class="dot unhealthy">28</span>
+              </div>
+              <div class="slip-footer">
+                <span>Allergen check</span>
+                <span>Dairy · Gluten</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">How it works</span>
+          <h2>From paper receipt to clear nutrition in three steps.</h2>
+          <p>
+            No manual calorie logging for every meal. Just scan the grocery bill you already have.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Capture &amp; extract locally</h3>
+            <p>
+              Take a photo or pick one from your gallery. EatSmart compresses and reads the
+              receipt text right on your phone using ML Kit OCR — only text is submitted.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Review &amp; edit items</h3>
+            <p>
+              Check extracted product names, quantities, and line totals. Add missing items or
+              fix store abbreviations before confirming your basket.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>See scores &amp; trends</h3>
+            <p>
+              Get personalized per-100g scores tailored to your dietary goals, spot possible
+              allergens, and track weekly or monthly spending shares.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mobile App Screenshots Placeholder Gallery -->
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <span class="eyebrow">App preview</span>
+            <h2>Designed for quick scans and calm review.</h2>
+          </div>
+          <p class="section-note">
+            Replace the placeholder files in <code>screenshots/</code> with your real app
+            captures (PNG/JPG, 9:19.5 ratio) and they will appear automatically.
+          </p>
+        </div>
+
+        <div class="screenshots-grid">
+          <!-- Screen 1 -->
+          <figure class="shot-card">
+            <div class="phone-frame phone-mini">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <img
+                  src="screenshots/01-home.png"
+                  alt="Home dashboard screenshot"
+                  class="screenshot-img"
+                  onload="this.parentElement.classList.add('has-image')"
+                  onerror="this.style.display='none'"
+                />
+                <div class="placeholder-slot">
+                  <span class="slot-ratio">9 : 19.5</span>
+                  <strong>Home &amp; Spend</strong>
+                  <p>Saved receipts &amp; current month spending summary</p>
+                  <code>screenshots/01-home.png</code>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <strong>1. Home &amp; Monthly Spend</strong>
+              <span>Recent baskets and monthly total at a glance.</span>
+            </figcaption>
+          </figure>
+
+          <!-- Screen 2 -->
+          <figure class="shot-card">
+            <div class="phone-frame phone-mini">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <img
+                  src="screenshots/02-scan-review.png"
+                  alt="Receipt OCR scan and item review screenshot"
+                  class="screenshot-img"
+                  onload="this.parentElement.classList.add('has-image')"
+                  onerror="this.style.display='none'"
+                />
+                <div class="placeholder-slot">
+                  <span class="slot-ratio">9 : 19.5</span>
+                  <strong>OCR &amp; Review</strong>
+                  <p>Editable item names, quantities, and line totals</p>
+                  <code>screenshots/02-scan-review.png</code>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <strong>2. Mandatory Item Review</strong>
+              <span>Edit OCR rows, prices, or add items before scoring.</span>
+            </figcaption>
+          </figure>
+
+          <!-- Screen 3 -->
+          <figure class="shot-card">
+            <div class="phone-frame phone-mini">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <img
+                  src="screenshots/03-receipt-score.png"
+                  alt="Receipt nutrition score and allergen flags screenshot"
+                  class="screenshot-img"
+                  onload="this.parentElement.classList.add('has-image')"
+                  onerror="this.style.display='none'"
+                />
+                <div class="placeholder-slot">
+                  <span class="slot-ratio">9 : 19.5</span>
+                  <strong>Scores &amp; Matches</strong>
+                  <p>Per-100g scores, USDA food matches, allergen flags</p>
+                  <code>screenshots/03-receipt-score.png</code>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <strong>3. Basket Score &amp; Allergens</strong>
+              <span>Explicit unknown values and manual food-match swaps.</span>
+            </figcaption>
+          </figure>
+
+          <!-- Screen 4 -->
+          <figure class="shot-card">
+            <div class="phone-frame phone-mini">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <img
+                  src="screenshots/04-reports.png"
+                  alt="Weekly and monthly nutrition and spending reports screenshot"
+                  class="screenshot-img"
+                  onload="this.parentElement.classList.add('has-image')"
+                  onerror="this.style.display='none'"
+                />
+                <div class="placeholder-slot">
+                  <span class="slot-ratio">9 : 19.5</span>
+                  <strong>Weekly &amp; Monthly</strong>
+                  <p>Score trends, spending shares &amp; top purchases</p>
+                  <code>screenshots/04-reports.png</code>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <strong>4. Trends &amp; Reports</strong>
+              <span>Nutrition coverage shown separately from spending.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Built for clarity</span>
+          <h2>Honest nutrition data, zero guesswork.</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">◎</div>
+            <h3>Personalized 100g scoring</h3>
+            <p>
+              Scores adapt to your age, sex, and dietary goal — whether you’re cutting added
+              sugar or prioritizing protein.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">△</div>
+            <h3>Explicit unknown values</h3>
+            <p>
+              If a food item lacks verified nutrition data, EatSmart labels it clearly instead
+              of assuming it’s healthy.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">⚑</div>
+            <h3>Possible allergen flags</h3>
+            <p>
+              Spot potential allergens across matched items and swap incorrect food matches
+              anytime from the receipt view.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">▤</div>
+            <h3>Private by design</h3>
+            <p>
+              Receipt OCR runs on your device, sample mode stays isolated from your account,
+              and permanent account deletion is one tap away.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download / CTA -->
+    <section id="download" class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-copy">
+            <span class="eyebrow">Ready to shop smarter?</span>
+            <h2>Start scanning your grocery receipts today.</h2>
+            <p>
+              Built with Expo &amp; React Native for Android and iOS, plus a browser preview
+              with a built-in sample basket.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-lime" href="#screenshots">Explore Android &amp; iOS</a>
+            <a class="btn btn-outline-light" href="#how-it-works">Learn how it works</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>EatSmart</strong>
+        <span>Grocery receipt &amp; nutrition companion.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#how-it-works">How it works</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#features">Features</a>
+      </div>
+      <p class="footer-copy">© <span id="year">2026</span> EatSmart. Static landing page.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

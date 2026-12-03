@@ -1,0 +1,296 @@
+{
+    "blocks": [
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 749,
+                "height": 134,
+                "left": 654,
+                "width": 804
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "und-Latn"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 749,
+                                "height": 57,
+                                "left": 655,
+                                "width": 82
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 749,
+                                    "x": 657
+                                },
+                                {
+                                    "y": 750,
+                                    "x": 737
+                                },
+                                {
+                                    "y": 806,
+                                    "x": 735
+                                },
+                                {
+                                    "y": 805,
+                                    "x": 655
+                                }
+                            ],
+                            "text": "SRI"
+                        },
+                        {
+                            "frame": {
+                                "top": 752,
+                                "height": 58,
+                                "left": 769,
+                                "width": 201
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 752,
+                                    "x": 771
+                                },
+                                {
+                                    "y": 755,
+                                    "x": 970
+                                },
+                                {
+                                    "y": 810,
+                                    "x": 968
+                                },
+                                {
+                                    "y": 807,
+                                    "x": 769
+                                }
+                            ],
+                            "text": "SUDALAI"
+                        },
+                        {
+                            "frame": {
+                                "top": 756,
+                                "height": 61,
+                                "left": 999,
+                                "width": 261
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 756,
+                                    "x": 1001
+                                },
+                                {
+                                    "y": 761,
+                                    "x": 1260
+                                },
+                                {
+                                    "y": 817,
+                                    "x": 1258
+                                },
+                                {
+                                    "y": 812,
+                                    "x": 999
+                                }
+                            ],
+                            "text": "MADASMAMY"
+                        },
+                        {
+                            "frame": {
+                                "top": 761,
+                                "height": 59,
+                                "left": 1287,
+                                "width": 171
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 761,
+                                    "x": 1289
+                                },
+                                {
+                                    "y": 764,
+                                    "x": 1458
+                                },
+                                {
+                                    "y": 820,
+                                    "x": 1456
+                                },
+                                {
+                                    "y": 817,
+                                    "x": 1287
+                                }
+                            ],
+                            "text": "THUNAI"
+                        }
+                    ],
+                    "frame": {
+                        "top": 749,
+                        "height": 71,
+                        "left": 655,
+                        "width": 803
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 749,
+                            "x": 657
+                        },
+                        {
+                            "y": 764,
+                            "x": 1458
+                        },
+                        {
+                            "y": 820,
+                            "x": 1456
+                        },
+                        {
+                            "y": 805,
+                            "x": 655
+                        }
+                    ],
+                    "text": "SRI SUDALAI MADASMAMY THUNAI"
+                },
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "jv"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 819,
+                                "height": 51,
+                                "left": 682,
+                                "width": 83
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 819,
+                                    "x": 684
+                                },
+                                {
+                                    "y": 820,
+                                    "x": 765
+                                },
+                                {
+                                    "y": 870,
+                                    "x": 763
+                                },
+                                {
+                                    "y": 869,
+                                    "x": 682
+                                }
+                            ],
+                            "text": "SRI"
+                        },
+                        {
+                            "frame": {
+                                "top": 821,
+                                "height": 58,
+                                "left": 796,
+                                "width": 436
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 821,
+                                    "x": 798
+                                },
+                                {
+                                    "y": 829,
+                                    "x": 1232
+                                },
+                                {
+                                    "y": 879,
+                                    "x": 1230
+                                },
+                                {
+                                    "y": 871,
+                                    "x": 796
+                                }
+                            ],
+                            "text": "PATHRAKALIAMMAN"
+                        },
+                        {
+                            "frame": {
+                                "top": 830,
+                                "height": 53,
+                                "left": 1260,
+                                "width": 169
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 830,
+                                    "x": 1262
+                                },
+                                {
+                                    "y": 833,
+                                    "x": 1429
+                                },
+                                {
+                                    "y": 883,
+                                    "x": 1427
+                                },
+                                {
+                                    "y": 880,
+                                    "x": 1260
+                                }
+                            ],
+                            "text": "THUNAI"
+                        }
+                    ],
+                    "frame": {
+                        "top": 819,
+                        "height": 64,
+                        "left": 682,
+                        "width": 747
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 819,
+                            "x": 684
+                        },
+                        {
+                            "y": 833,
+                            "x": 1429
+                        },
+                        {
+                            "y": 883,
+                            "x": 1427
+                        },
+                        {
+                            "y": 869,
+                            "x": 682
+                        }
+                    ],
+                    "text": "SRI PATHRAKALIAMMAN THUNAI"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 749,
+                    "x": 657
+                },
+                {
+                    "y": 764,
+                    "x": 1458
+                },
+                {
+                    "y": 883,
+                    "x": 1455
+                },
+                {
+                    "y": 868,
+                    "x": 654
+                }
+            ],
+            "text": "block_text"
+        }
+    ],
+    "text": "full_text"
+}

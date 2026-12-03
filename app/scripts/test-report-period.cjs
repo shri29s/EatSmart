@@ -1,0 +1,16 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const ts = require('typescript');
+const vm = require('node:vm');
+const code = ts.transpileModule(fs.readFileSync('src/features/reportPeriod.ts', 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS } }).outputText;
+const sandbox = { exports: {} };
+vm.runInNewContext(code, sandbox);
+const { shiftPeriod, validDate, periodLabel } = sandbox.exports;
+assert.equal(shiftPeriod('2026-03-31', 'monthly', -1), '2026-02-01');
+assert.equal(shiftPeriod('2026-01-01', 'monthly', -1), '2025-12-01');
+assert.equal(shiftPeriod('2026-11-05', 'weekly', -1), '2026-10-29');
+assert.equal(validDate('2026-02-30'), false);
+assert.equal(validDate('2028-02-29'), true);
+assert.equal(validDate('2026-9-2'), false);
+assert.equal(periodLabel('2026-09-02', 'monthly'), 'September 2026');
+console.log('Report date and navigation tests passed.');

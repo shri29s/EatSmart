@@ -1,0 +1,4441 @@
+{
+    "blocks": [
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 749,
+                "height": 134,
+                "left": 654,
+                "width": 804
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "und-Latn"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 749,
+                                "height": 57,
+                                "left": 655,
+                                "width": 82
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 749,
+                                    "x": 657
+                                },
+                                {
+                                    "y": 750,
+                                    "x": 737
+                                },
+                                {
+                                    "y": 806,
+                                    "x": 735
+                                },
+                                {
+                                    "y": 805,
+                                    "x": 655
+                                }
+                            ],
+                            "text": "SRI"
+                        },
+                        {
+                            "frame": {
+                                "top": 752,
+                                "height": 58,
+                                "left": 769,
+                                "width": 201
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 752,
+                                    "x": 771
+                                },
+                                {
+                                    "y": 755,
+                                    "x": 970
+                                },
+                                {
+                                    "y": 810,
+                                    "x": 968
+                                },
+                                {
+                                    "y": 807,
+                                    "x": 769
+                                }
+                            ],
+                            "text": "SUDALAI"
+                        },
+                        {
+                            "frame": {
+                                "top": 756,
+                                "height": 61,
+                                "left": 999,
+                                "width": 261
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 756,
+                                    "x": 1001
+                                },
+                                {
+                                    "y": 761,
+                                    "x": 1260
+                                },
+                                {
+                                    "y": 817,
+                                    "x": 1258
+                                },
+                                {
+                                    "y": 812,
+                                    "x": 999
+                                }
+                            ],
+                            "text": "MADASMAMY"
+                        },
+                        {
+                            "frame": {
+                                "top": 761,
+                                "height": 59,
+                                "left": 1287,
+                                "width": 171
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 761,
+                                    "x": 1289
+                                },
+                                {
+                                    "y": 764,
+                                    "x": 1458
+                                },
+                                {
+                                    "y": 820,
+                                    "x": 1456
+                                },
+                                {
+                                    "y": 817,
+                                    "x": 1287
+                                }
+                            ],
+                            "text": "THUNAI"
+                        }
+                    ],
+                    "frame": {
+                        "top": 749,
+                        "height": 71,
+                        "left": 655,
+                        "width": 803
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 749,
+                            "x": 657
+                        },
+                        {
+                            "y": 764,
+                            "x": 1458
+                        },
+                        {
+                            "y": 820,
+                            "x": 1456
+                        },
+                        {
+                            "y": 805,
+                            "x": 655
+                        }
+                    ],
+                    "text": "SRI SUDALAI MADASMAMY THUNAI"
+                },
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "jv"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 819,
+                                "height": 51,
+                                "left": 682,
+                                "width": 83
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 819,
+                                    "x": 684
+                                },
+                                {
+                                    "y": 820,
+                                    "x": 765
+                                },
+                                {
+                                    "y": 870,
+                                    "x": 763
+                                },
+                                {
+                                    "y": 869,
+                                    "x": 682
+                                }
+                            ],
+                            "text": "SRI"
+                        },
+                        {
+                            "frame": {
+                                "top": 821,
+                                "height": 58,
+                                "left": 796,
+                                "width": 436
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 821,
+                                    "x": 798
+                                },
+                                {
+                                    "y": 829,
+                                    "x": 1232
+                                },
+                                {
+                                    "y": 879,
+                                    "x": 1230
+                                },
+                                {
+                                    "y": 871,
+                                    "x": 796
+                                }
+                            ],
+                            "text": "PATHRAKALIAMMAN"
+                        },
+                        {
+                            "frame": {
+                                "top": 830,
+                                "height": 53,
+                                "left": 1260,
+                                "width": 169
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 830,
+                                    "x": 1262
+                                },
+                                {
+                                    "y": 833,
+                                    "x": 1429
+                                },
+                                {
+                                    "y": 883,
+                                    "x": 1427
+                                },
+                                {
+                                    "y": 880,
+                                    "x": 1260
+                                }
+                            ],
+                            "text": "THUNAI"
+                        }
+                    ],
+                    "frame": {
+                        "top": 819,
+                        "height": 64,
+                        "left": 682,
+                        "width": 747
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 819,
+                            "x": 684
+                        },
+                        {
+                            "y": 833,
+                            "x": 1429
+                        },
+                        {
+                            "y": 883,
+                            "x": 1427
+                        },
+                        {
+                            "y": 869,
+                            "x": 682
+                        }
+                    ],
+                    "text": "SRI PATHRAKALIAMMAN THUNAI"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 749,
+                    "x": 657
+                },
+                {
+                    "y": 764,
+                    "x": 1458
+                },
+                {
+                    "y": 883,
+                    "x": 1455
+                },
+                {
+                    "y": 868,
+                    "x": 654
+                }
+            ],
+            "text": "SRI SUDALAI MADASMAMY THUNAI\nSRI PATHRAKALIAMMAN THUNAI"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 881,
+                "height": 138,
+                "left": 366,
+                "width": 1372
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 881,
+                                "height": 121,
+                                "left": 366,
+                                "width": 338
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 881,
+                                    "x": 368
+                                },
+                                {
+                                    "y": 886,
+                                    "x": 704
+                                },
+                                {
+                                    "y": 1002,
+                                    "x": 702
+                                },
+                                {
+                                    "y": 997,
+                                    "x": 366
+                                }
+                            ],
+                            "text": "MAHESH"
+                        },
+                        {
+                            "frame": {
+                                "top": 888,
+                                "height": 125,
+                                "left": 769,
+                                "width": 629
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 888,
+                                    "x": 771
+                                },
+                                {
+                                    "y": 898,
+                                    "x": 1398
+                                },
+                                {
+                                    "y": 1013,
+                                    "x": 1396
+                                },
+                                {
+                                    "y": 1003,
+                                    "x": 769
+                                }
+                            ],
+                            "text": "STORES/RICE"
+                        },
+                        {
+                            "frame": {
+                                "top": 899,
+                                "height": 119,
+                                "left": 1460,
+                                "width": 278
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 899,
+                                    "x": 1462
+                                },
+                                {
+                                    "y": 903,
+                                    "x": 1738
+                                },
+                                {
+                                    "y": 1018,
+                                    "x": 1736
+                                },
+                                {
+                                    "y": 1014,
+                                    "x": 1460
+                                }
+                            ],
+                            "text": "MANDY"
+                        }
+                    ],
+                    "frame": {
+                        "top": 881,
+                        "height": 138,
+                        "left": 366,
+                        "width": 1372
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 881,
+                            "x": 368
+                        },
+                        {
+                            "y": 903,
+                            "x": 1738
+                        },
+                        {
+                            "y": 1019,
+                            "x": 1736
+                        },
+                        {
+                            "y": 997,
+                            "x": 366
+                        }
+                    ],
+                    "text": "MAHESH STORES/RICE MANDY"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 881,
+                    "x": 368
+                },
+                {
+                    "y": 903,
+                    "x": 1738
+                },
+                {
+                    "y": 1019,
+                    "x": 1736
+                },
+                {
+                    "y": 997,
+                    "x": 366
+                }
+            ],
+            "text": "MAHESH STORES/RICE MANDY"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 1009,
+                "height": 76,
+                "left": 539,
+                "width": 1030
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "lt"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1009,
+                                "height": 61,
+                                "left": 539,
+                                "width": 191
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1009,
+                                    "x": 541
+                                },
+                                {
+                                    "y": 1012,
+                                    "x": 730
+                                },
+                                {
+                                    "y": 1070,
+                                    "x": 728
+                                },
+                                {
+                                    "y": 1067,
+                                    "x": 539
+                                }
+                            ],
+                            "text": "NO.258,"
+                        },
+                        {
+                            "frame": {
+                                "top": 1014,
+                                "height": 61,
+                                "left": 768,
+                                "width": 232
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1014,
+                                    "x": 770
+                                },
+                                {
+                                    "y": 1018,
+                                    "x": 1000
+                                },
+                                {
+                                    "y": 1075,
+                                    "x": 998
+                                },
+                                {
+                                    "y": 1071,
+                                    "x": 768
+                                }
+                            ],
+                            "text": "SUNNAMBU"
+                        },
+                        {
+                            "frame": {
+                                "top": 1018,
+                                "height": 62,
+                                "left": 1028,
+                                "width": 232
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1018,
+                                    "x": 1030
+                                },
+                                {
+                                    "y": 1022,
+                                    "x": 1260
+                                },
+                                {
+                                    "y": 1080,
+                                    "x": 1258
+                                },
+                                {
+                                    "y": 1076,
+                                    "x": 1028
+                                }
+                            ],
+                            "text": "KOLATHUR"
+                        },
+                        {
+                            "frame": {
+                                "top": 1023,
+                                "height": 59,
+                                "left": 1288,
+                                "width": 116
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1023,
+                                    "x": 1290
+                                },
+                                {
+                                    "y": 1025,
+                                    "x": 1404
+                                },
+                                {
+                                    "y": 1082,
+                                    "x": 1402
+                                },
+                                {
+                                    "y": 1080,
+                                    "x": 1288
+                                }
+                            ],
+                            "text": "MAIN"
+                        },
+                        {
+                            "frame": {
+                                "top": 1026,
+                                "height": 59,
+                                "left": 1431,
+                                "width": 138
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1026,
+                                    "x": 1433
+                                },
+                                {
+                                    "y": 1028,
+                                    "x": 1569
+                                },
+                                {
+                                    "y": 1085,
+                                    "x": 1567
+                                },
+                                {
+                                    "y": 1083,
+                                    "x": 1431
+                                }
+                            ],
+                            "text": "ROAD,"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1009,
+                        "height": 76,
+                        "left": 539,
+                        "width": 1030
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1009,
+                            "x": 541
+                        },
+                        {
+                            "y": 1027,
+                            "x": 1569
+                        },
+                        {
+                            "y": 1085,
+                            "x": 1567
+                        },
+                        {
+                            "y": 1067,
+                            "x": 539
+                        }
+                    ],
+                    "text": "NO.258, SUNNAMBU KOLATHUR MAIN ROAD,"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 1009,
+                    "x": 541
+                },
+                {
+                    "y": 1027,
+                    "x": 1569
+                },
+                {
+                    "y": 1085,
+                    "x": 1567
+                },
+                {
+                    "y": 1067,
+                    "x": 539
+                }
+            ],
+            "text": "NO.258, SUNNAMBU KOLATHUR MAIN ROAD,"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 1068,
+                "height": 299,
+                "left": 358,
+                "width": 1355
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "und-Latn"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1076,
+                                "height": 64,
+                                "left": 363,
+                                "width": 283
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1076,
+                                    "x": 364
+                                },
+                                {
+                                    "y": 1080,
+                                    "x": 646
+                                },
+                                {
+                                    "y": 1140,
+                                    "x": 645
+                                },
+                                {
+                                    "y": 1136,
+                                    "x": 363
+                                }
+                            ],
+                            "text": "VIDUTHALAI"
+                        },
+                        {
+                            "frame": {
+                                "top": 1081,
+                                "height": 61,
+                                "left": 683,
+                                "width": 163
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1081,
+                                    "x": 684
+                                },
+                                {
+                                    "y": 1083,
+                                    "x": 846
+                                },
+                                {
+                                    "y": 1142,
+                                    "x": 845
+                                },
+                                {
+                                    "y": 1140,
+                                    "x": 683
+                                }
+                            ],
+                            "text": "NAGAR,"
+                        },
+                        {
+                            "frame": {
+                                "top": 1084,
+                                "height": 65,
+                                "left": 883,
+                                "width": 399
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1084,
+                                    "x": 884
+                                },
+                                {
+                                    "y": 1089,
+                                    "x": 1282
+                                },
+                                {
+                                    "y": 1149,
+                                    "x": 1281
+                                },
+                                {
+                                    "y": 1144,
+                                    "x": 883
+                                }
+                            ],
+                            "text": "KOVILAMBAKKAM,"
+                        },
+                        {
+                            "frame": {
+                                "top": 1090,
+                                "height": 62,
+                                "left": 1317,
+                                "width": 198
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1090,
+                                    "x": 1318
+                                },
+                                {
+                                    "y": 1092,
+                                    "x": 1515
+                                },
+                                {
+                                    "y": 1152,
+                                    "x": 1514
+                                },
+                                {
+                                    "y": 1150,
+                                    "x": 1317
+                                }
+                            ],
+                            "text": "CHENNAI"
+                        },
+                        {
+                            "frame": {
+                                "top": 1094,
+                                "height": 59,
+                                "left": 1548,
+                                "width": 25
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1094,
+                                    "x": 1549
+                                },
+                                {
+                                    "y": 1094,
+                                    "x": 1573
+                                },
+                                {
+                                    "y": 1153,
+                                    "x": 1572
+                                },
+                                {
+                                    "y": 1153,
+                                    "x": 1548
+                                }
+                            ],
+                            "text": "-"
+                        },
+                        {
+                            "frame": {
+                                "top": 1095,
+                                "height": 60,
+                                "left": 1611,
+                                "width": 102
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1095,
+                                    "x": 1612
+                                },
+                                {
+                                    "y": 1096,
+                                    "x": 1713
+                                },
+                                {
+                                    "y": 1155,
+                                    "x": 1712
+                                },
+                                {
+                                    "y": 1154,
+                                    "x": 1611
+                                }
+                            ],
+                            "text": "129."
+                        }
+                    ],
+                    "frame": {
+                        "top": 1076,
+                        "height": 79,
+                        "left": 363,
+                        "width": 1350
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1076,
+                            "x": 364
+                        },
+                        {
+                            "y": 1095,
+                            "x": 1713
+                        },
+                        {
+                            "y": 1155,
+                            "x": 1712
+                        },
+                        {
+                            "y": 1136,
+                            "x": 363
+                        }
+                    ],
+                    "text": "VIDUTHALAI NAGAR, KOVILAMBAKKAM, CHENNAI - 129."
+                },
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1149,
+                                "height": 56,
+                                "left": 739,
+                                "width": 115
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1149,
+                                    "x": 741
+                                },
+                                {
+                                    "y": 1151,
+                                    "x": 854
+                                },
+                                {
+                                    "y": 1205,
+                                    "x": 852
+                                },
+                                {
+                                    "y": 1203,
+                                    "x": 739
+                                }
+                            ],
+                            "text": "NEAR"
+                        },
+                        {
+                            "frame": {
+                                "top": 1153,
+                                "height": 55,
+                                "left": 881,
+                                "width": 59
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1153,
+                                    "x": 883
+                                },
+                                {
+                                    "y": 1154,
+                                    "x": 940
+                                },
+                                {
+                                    "y": 1208,
+                                    "x": 938
+                                },
+                                {
+                                    "y": 1207,
+                                    "x": 881
+                                }
+                            ],
+                            "text": "BY"
+                        },
+                        {
+                            "frame": {
+                                "top": 1155,
+                                "height": 60,
+                                "left": 968,
+                                "width": 237
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1155,
+                                    "x": 970
+                                },
+                                {
+                                    "y": 1161,
+                                    "x": 1205
+                                },
+                                {
+                                    "y": 1215,
+                                    "x": 1203
+                                },
+                                {
+                                    "y": 1209,
+                                    "x": 968
+                                }
+                            ],
+                            "text": "HAXHORTH"
+                        },
+                        {
+                            "frame": {
+                                "top": 1162,
+                                "height": 57,
+                                "left": 1233,
+                                "width": 143
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1162,
+                                    "x": 1235
+                                },
+                                {
+                                    "y": 1165,
+                                    "x": 1376
+                                },
+                                {
+                                    "y": 1219,
+                                    "x": 1374
+                                },
+                                {
+                                    "y": 1216,
+                                    "x": 1233
+                                }
+                            ],
+                            "text": "NAGAR"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1149,
+                        "height": 70,
+                        "left": 739,
+                        "width": 637
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1149,
+                            "x": 741
+                        },
+                        {
+                            "y": 1165,
+                            "x": 1376
+                        },
+                        {
+                            "y": 1219,
+                            "x": 1374
+                        },
+                        {
+                            "y": 1203,
+                            "x": 739
+                        }
+                    ],
+                    "text": "NEAR BY HAXHORTH NAGAR"
+                },
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1217,
+                                "height": 58,
+                                "left": 737,
+                                "width": 167
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1217,
+                                    "x": 739
+                                },
+                                {
+                                    "y": 1220,
+                                    "x": 904
+                                },
+                                {
+                                    "y": 1275,
+                                    "x": 902
+                                },
+                                {
+                                    "y": 1272,
+                                    "x": 737
+                                }
+                            ],
+                            "text": "GSTIN:"
+                        },
+                        {
+                            "frame": {
+                                "top": 1222,
+                                "height": 65,
+                                "left": 941,
+                                "width": 436
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1222,
+                                    "x": 943
+                                },
+                                {
+                                    "y": 1232,
+                                    "x": 1377
+                                },
+                                {
+                                    "y": 1287,
+                                    "x": 1375
+                                },
+                                {
+                                    "y": 1277,
+                                    "x": 941
+                                }
+                            ],
+                            "text": "33000PH4653J1ZG"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1217,
+                        "height": 69,
+                        "left": 737,
+                        "width": 640
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1217,
+                            "x": 739
+                        },
+                        {
+                            "y": 1231,
+                            "x": 1377
+                        },
+                        {
+                            "y": 1286,
+                            "x": 1375
+                        },
+                        {
+                            "y": 1272,
+                            "x": 737
+                        }
+                    ],
+                    "text": "GSTIN: 33000PH4653J1ZG"
+                },
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1288,
+                                "height": 59,
+                                "left": 648,
+                                "width": 80
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1288,
+                                    "x": 650
+                                },
+                                {
+                                    "y": 1289,
+                                    "x": 728
+                                },
+                                {
+                                    "y": 1347,
+                                    "x": 726
+                                },
+                                {
+                                    "y": 1346,
+                                    "x": 648
+                                }
+                            ],
+                            "text": "PH:"
+                        },
+                        {
+                            "frame": {
+                                "top": 1290,
+                                "height": 63,
+                                "left": 763,
+                                "width": 292
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1290,
+                                    "x": 765
+                                },
+                                {
+                                    "y": 1295,
+                                    "x": 1055
+                                },
+                                {
+                                    "y": 1353,
+                                    "x": 1053
+                                },
+                                {
+                                    "y": 1348,
+                                    "x": 763
+                                }
+                            ],
+                            "text": "8608485804"
+                        },
+                        {
+                            "frame": {
+                                "top": 1296,
+                                "height": 57,
+                                "left": 1086,
+                                "width": 28
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1296,
+                                    "x": 1088
+                                },
+                                {
+                                    "y": 1296,
+                                    "x": 1114
+                                },
+                                {
+                                    "y": 1353,
+                                    "x": 1112
+                                },
+                                {
+                                    "y": 1353,
+                                    "x": 1086
+                                }
+                            ],
+                            "text": "/"
+                        },
+                        {
+                            "frame": {
+                                "top": 1297,
+                                "height": 63,
+                                "left": 1143,
+                                "width": 287
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1297,
+                                    "x": 1145
+                                },
+                                {
+                                    "y": 1302,
+                                    "x": 1430
+                                },
+                                {
+                                    "y": 1360,
+                                    "x": 1428
+                                },
+                                {
+                                    "y": 1355,
+                                    "x": 1143
+                                }
+                            ],
+                            "text": "9345472597"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1288,
+                        "height": 71,
+                        "left": 648,
+                        "width": 782
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1288,
+                            "x": 650
+                        },
+                        {
+                            "y": 1301,
+                            "x": 1430
+                        },
+                        {
+                            "y": 1359,
+                            "x": 1428
+                        },
+                        {
+                            "y": 1346,
+                            "x": 648
+                        }
+                    ],
+                    "text": "PH: 8608485804 / 9345472597"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 1068,
+                    "x": 364
+                },
+                {
+                    "y": 1095,
+                    "x": 1713
+                },
+                {
+                    "y": 1367,
+                    "x": 1707
+                },
+                {
+                    "y": 1340,
+                    "x": 358
+                }
+            ],
+            "text": "VIDUTHALAI NAGAR, KOVILAMBAKKAM, CHENNAI - 129.\nNEAR BY HAXHORTH NAGAR\nGSTIN: 33000PH4653J1ZG\nPH: 8608485804 / 9345472597"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 1582,
+                "height": 106,
+                "left": 363,
+                "width": 341
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1582,
+                                "height": 106,
+                                "left": 363,
+                                "width": 105
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1582,
+                                    "x": 363
+                                },
+                                {
+                                    "y": 1582,
+                                    "x": 468
+                                },
+                                {
+                                    "y": 1688,
+                                    "x": 468
+                                },
+                                {
+                                    "y": 1688,
+                                    "x": 363
+                                }
+                            ],
+                            "text": "Bill"
+                        },
+                        {
+                            "frame": {
+                                "top": 1582,
+                                "height": 106,
+                                "left": 508,
+                                "width": 52
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1582,
+                                    "x": 508
+                                },
+                                {
+                                    "y": 1582,
+                                    "x": 560
+                                },
+                                {
+                                    "y": 1688,
+                                    "x": 560
+                                },
+                                {
+                                    "y": 1688,
+                                    "x": 508
+                                }
+                            ],
+                            "text": "No"
+                        },
+                        {
+                            "frame": {
+                                "top": 1582,
+                                "height": 106,
+                                "left": 601,
+                                "width": 103
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1582,
+                                    "x": 601
+                                },
+                                {
+                                    "y": 1582,
+                                    "x": 704
+                                },
+                                {
+                                    "y": 1688,
+                                    "x": 704
+                                },
+                                {
+                                    "y": 1688,
+                                    "x": 601
+                                }
+                            ],
+                            "text": "-86"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1582,
+                        "height": 106,
+                        "left": 363,
+                        "width": 341
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1582,
+                            "x": 363
+                        },
+                        {
+                            "y": 1582,
+                            "x": 704
+                        },
+                        {
+                            "y": 1688,
+                            "x": 704
+                        },
+                        {
+                            "y": 1688,
+                            "x": 363
+                        }
+                    ],
+                    "text": "Bill No -86"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 1582,
+                    "x": 363
+                },
+                {
+                    "y": 1582,
+                    "x": 704
+                },
+                {
+                    "y": 1688,
+                    "x": 704
+                },
+                {
+                    "y": 1688,
+                    "x": 363
+                }
+            ],
+            "text": "Bill No -86"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 1705,
+                "height": 70,
+                "left": 364,
+                "width": 457
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "und-Latn"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1710,
+                                "height": 65,
+                                "left": 364,
+                                "width": 194
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1713,
+                                    "x": 364
+                                },
+                                {
+                                    "y": 1710,
+                                    "x": 558
+                                },
+                                {
+                                    "y": 1772,
+                                    "x": 558
+                                },
+                                {
+                                    "y": 1775,
+                                    "x": 364
+                                }
+                            ],
+                            "text": "Cashier"
+                        },
+                        {
+                            "frame": {
+                                "top": 1709,
+                                "height": 62,
+                                "left": 619,
+                                "width": 17
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1710,
+                                    "x": 619
+                                },
+                                {
+                                    "y": 1709,
+                                    "x": 636
+                                },
+                                {
+                                    "y": 1770,
+                                    "x": 636
+                                },
+                                {
+                                    "y": 1771,
+                                    "x": 619
+                                }
+                            ],
+                            "text": ":"
+                        },
+                        {
+                            "frame": {
+                                "top": 1706,
+                                "height": 65,
+                                "left": 649,
+                                "width": 172
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1709,
+                                    "x": 649
+                                },
+                                {
+                                    "y": 1706,
+                                    "x": 821
+                                },
+                                {
+                                    "y": 1768,
+                                    "x": 821
+                                },
+                                {
+                                    "y": 1771,
+                                    "x": 649
+                                }
+                            ],
+                            "text": "MAHESH"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1705,
+                        "height": 70,
+                        "left": 364,
+                        "width": 457
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1713,
+                            "x": 364
+                        },
+                        {
+                            "y": 1705,
+                            "x": 821
+                        },
+                        {
+                            "y": 1767,
+                            "x": 821
+                        },
+                        {
+                            "y": 1775,
+                            "x": 364
+                        }
+                    ],
+                    "text": "Cashier : MAHESH"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 1713,
+                    "x": 364
+                },
+                {
+                    "y": 1705,
+                    "x": 821
+                },
+                {
+                    "y": 1767,
+                    "x": 821
+                },
+                {
+                    "y": 1775,
+                    "x": 364
+                }
+            ],
+            "text": "Cashier : MAHESH"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 1857,
+                "height": 49,
+                "left": 373,
+                "width": 249
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "ht"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1857,
+                                "height": 49,
+                                "left": 373,
+                                "width": 107
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1857,
+                                    "x": 373
+                                },
+                                {
+                                    "y": 1857,
+                                    "x": 480
+                                },
+                                {
+                                    "y": 1906,
+                                    "x": 480
+                                },
+                                {
+                                    "y": 1906,
+                                    "x": 373
+                                }
+                            ],
+                            "text": "Iten"
+                        },
+                        {
+                            "frame": {
+                                "top": 1857,
+                                "height": 49,
+                                "left": 512,
+                                "width": 110
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1857,
+                                    "x": 512
+                                },
+                                {
+                                    "y": 1857,
+                                    "x": 622
+                                },
+                                {
+                                    "y": 1906,
+                                    "x": 622
+                                },
+                                {
+                                    "y": 1906,
+                                    "x": 512
+                                }
+                            ],
+                            "text": "Nane"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1857,
+                        "height": 49,
+                        "left": 373,
+                        "width": 249
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1857,
+                            "x": 373
+                        },
+                        {
+                            "y": 1857,
+                            "x": 622
+                        },
+                        {
+                            "y": 1906,
+                            "x": 622
+                        },
+                        {
+                            "y": 1906,
+                            "x": 373
+                        }
+                    ],
+                    "text": "Iten Nane"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 1857,
+                    "x": 373
+                },
+                {
+                    "y": 1857,
+                    "x": 622
+                },
+                {
+                    "y": 1906,
+                    "x": 622
+                },
+                {
+                    "y": 1906,
+                    "x": 373
+                }
+            ],
+            "text": "Iten Nane"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 1504,
+                "height": 55,
+                "left": 910,
+                "width": 287
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1504,
+                                "height": 54,
+                                "left": 910,
+                                "width": 147
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1504,
+                                    "x": 911
+                                },
+                                {
+                                    "y": 1505,
+                                    "x": 1057
+                                },
+                                {
+                                    "y": 1558,
+                                    "x": 1056
+                                },
+                                {
+                                    "y": 1557,
+                                    "x": 910
+                                }
+                            ],
+                            "text": "PAYTH"
+                        },
+                        {
+                            "frame": {
+                                "top": 1506,
+                                "height": 53,
+                                "left": 1086,
+                                "width": 111
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1506,
+                                    "x": 1087
+                                },
+                                {
+                                    "y": 1507,
+                                    "x": 1197
+                                },
+                                {
+                                    "y": 1559,
+                                    "x": 1196
+                                },
+                                {
+                                    "y": 1558,
+                                    "x": 1086
+                                }
+                            ],
+                            "text": "Bill"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1504,
+                        "height": 55,
+                        "left": 910,
+                        "width": 287
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1504,
+                            "x": 911
+                        },
+                        {
+                            "y": 1506,
+                            "x": 1197
+                        },
+                        {
+                            "y": 1559,
+                            "x": 1196
+                        },
+                        {
+                            "y": 1557,
+                            "x": 910
+                        }
+                    ],
+                    "text": "PAYTH Bill"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 1504,
+                    "x": 911
+                },
+                {
+                    "y": 1506,
+                    "x": 1197
+                },
+                {
+                    "y": 1559,
+                    "x": 1196
+                },
+                {
+                    "y": 1557,
+                    "x": 910
+                }
+            ],
+            "text": "PAYTH Bill"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2069,
+                "height": 53,
+                "left": 358,
+                "width": 553
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "ny"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2069,
+                                "height": 53,
+                                "left": 358,
+                                "width": 200
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2069,
+                                    "x": 358
+                                },
+                                {
+                                    "y": 2069,
+                                    "x": 558
+                                },
+                                {
+                                    "y": 2122,
+                                    "x": 558
+                                },
+                                {
+                                    "y": 2122,
+                                    "x": 358
+                                }
+                            ],
+                            "text": "ULUTHAM"
+                        },
+                        {
+                            "frame": {
+                                "top": 2069,
+                                "height": 53,
+                                "left": 586,
+                                "width": 206
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2069,
+                                    "x": 586
+                                },
+                                {
+                                    "y": 2069,
+                                    "x": 792
+                                },
+                                {
+                                    "y": 2122,
+                                    "x": 792
+                                },
+                                {
+                                    "y": 2122,
+                                    "x": 586
+                                }
+                            ],
+                            "text": "PARUPPU"
+                        },
+                        {
+                            "frame": {
+                                "top": 2069,
+                                "height": 53,
+                                "left": 827,
+                                "width": 84
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2069,
+                                    "x": 827
+                                },
+                                {
+                                    "y": 2069,
+                                    "x": 911
+                                },
+                                {
+                                    "y": 2122,
+                                    "x": 911
+                                },
+                                {
+                                    "y": 2122,
+                                    "x": 827
+                                }
+                            ],
+                            "text": "1KG"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2069,
+                        "height": 53,
+                        "left": 358,
+                        "width": 553
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2069,
+                            "x": 358
+                        },
+                        {
+                            "y": 2069,
+                            "x": 911
+                        },
+                        {
+                            "y": 2122,
+                            "x": 911
+                        },
+                        {
+                            "y": 2122,
+                            "x": 358
+                        }
+                    ],
+                    "text": "ULUTHAM PARUPPU 1KG"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2069,
+                    "x": 358
+                },
+                {
+                    "y": 2069,
+                    "x": 911
+                },
+                {
+                    "y": 2122,
+                    "x": 911
+                },
+                {
+                    "y": 2122,
+                    "x": 358
+                }
+            ],
+            "text": "ULUTHAM PARUPPU 1KG"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 1923,
+                "height": 59,
+                "left": 908,
+                "width": 90
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "und-Latn"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1923,
+                                "height": 59,
+                                "left": 908,
+                                "width": 90
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1923,
+                                    "x": 911
+                                },
+                                {
+                                    "y": 1926,
+                                    "x": 998
+                                },
+                                {
+                                    "y": 1982,
+                                    "x": 995
+                                },
+                                {
+                                    "y": 1979,
+                                    "x": 908
+                                }
+                            ],
+                            "text": "Qty"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1923,
+                        "height": 59,
+                        "left": 908,
+                        "width": 90
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1923,
+                            "x": 911
+                        },
+                        {
+                            "y": 1926,
+                            "x": 998
+                        },
+                        {
+                            "y": 1982,
+                            "x": 995
+                        },
+                        {
+                            "y": 1979,
+                            "x": 908
+                        }
+                    ],
+                    "text": "Qty"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 1923,
+                    "x": 911
+                },
+                {
+                    "y": 1926,
+                    "x": 998
+                },
+                {
+                    "y": 1982,
+                    "x": 995
+                },
+                {
+                    "y": 1979,
+                    "x": 908
+                }
+            ],
+            "text": "Qty"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2139,
+                "height": 134,
+                "left": 352,
+                "width": 588
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "am"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2139,
+                                "height": 56,
+                                "left": 797,
+                                "width": 142
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2143,
+                                    "x": 797
+                                },
+                                {
+                                    "y": 2139,
+                                    "x": 938
+                                },
+                                {
+                                    "y": 2191,
+                                    "x": 939
+                                },
+                                {
+                                    "y": 2195,
+                                    "x": 798
+                                }
+                            ],
+                            "text": "1.000"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2139,
+                        "height": 56,
+                        "left": 797,
+                        "width": 142
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2143,
+                            "x": 797
+                        },
+                        {
+                            "y": 2139,
+                            "x": 938
+                        },
+                        {
+                            "y": 2191,
+                            "x": 939
+                        },
+                        {
+                            "y": 2195,
+                            "x": 798
+                        }
+                    ],
+                    "text": "1.000"
+                },
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "und-Latn"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2214,
+                                "height": 54,
+                                "left": 354,
+                                "width": 231
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2214,
+                                    "x": 354
+                                },
+                                {
+                                    "y": 2214,
+                                    "x": 585
+                                },
+                                {
+                                    "y": 2268,
+                                    "x": 585
+                                },
+                                {
+                                    "y": 2268,
+                                    "x": 354
+                                }
+                            ],
+                            "text": "THUVARAN"
+                        },
+                        {
+                            "frame": {
+                                "top": 2214,
+                                "height": 54,
+                                "left": 615,
+                                "width": 203
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2214,
+                                    "x": 615
+                                },
+                                {
+                                    "y": 2214,
+                                    "x": 818
+                                },
+                                {
+                                    "y": 2268,
+                                    "x": 818
+                                },
+                                {
+                                    "y": 2268,
+                                    "x": 615
+                                }
+                            ],
+                            "text": "PARUPU1"
+                        },
+                        {
+                            "frame": {
+                                "top": 2214,
+                                "height": 54,
+                                "left": 851,
+                                "width": 62
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2214,
+                                    "x": 851
+                                },
+                                {
+                                    "y": 2214,
+                                    "x": 913
+                                },
+                                {
+                                    "y": 2268,
+                                    "x": 913
+                                },
+                                {
+                                    "y": 2268,
+                                    "x": 851
+                                }
+                            ],
+                            "text": "KG"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2214,
+                        "height": 54,
+                        "left": 354,
+                        "width": 559
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2214,
+                            "x": 354
+                        },
+                        {
+                            "y": 2214,
+                            "x": 913
+                        },
+                        {
+                            "y": 2268,
+                            "x": 913
+                        },
+                        {
+                            "y": 2268,
+                            "x": 354
+                        }
+                    ],
+                    "text": "THUVARAN PARUPU1 KG"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2146,
+                    "x": 352
+                },
+                {
+                    "y": 2139,
+                    "x": 939
+                },
+                {
+                    "y": 2266,
+                    "x": 940
+                },
+                {
+                    "y": 2273,
+                    "x": 353
+                }
+            ],
+            "text": "1.000\nTHUVARAN PARUPU1 KG"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2354,
+                "height": 63,
+                "left": 365,
+                "width": 488
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "et"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2354,
+                                "height": 63,
+                                "left": 365,
+                                "width": 148
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2354,
+                                    "x": 365
+                                },
+                                {
+                                    "y": 2354,
+                                    "x": 513
+                                },
+                                {
+                                    "y": 2417,
+                                    "x": 513
+                                },
+                                {
+                                    "y": 2417,
+                                    "x": 365
+                                }
+                            ],
+                            "text": "PAASI"
+                        },
+                        {
+                            "frame": {
+                                "top": 2354,
+                                "height": 63,
+                                "left": 529,
+                                "width": 206
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2354,
+                                    "x": 529
+                                },
+                                {
+                                    "y": 2354,
+                                    "x": 735
+                                },
+                                {
+                                    "y": 2417,
+                                    "x": 735
+                                },
+                                {
+                                    "y": 2417,
+                                    "x": 529
+                                }
+                            ],
+                            "text": "PARUPPU"
+                        },
+                        {
+                            "frame": {
+                                "top": 2354,
+                                "height": 63,
+                                "left": 770,
+                                "width": 83
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2354,
+                                    "x": 770
+                                },
+                                {
+                                    "y": 2354,
+                                    "x": 853
+                                },
+                                {
+                                    "y": 2417,
+                                    "x": 853
+                                },
+                                {
+                                    "y": 2417,
+                                    "x": 770
+                                }
+                            ],
+                            "text": "TKG"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2354,
+                        "height": 63,
+                        "left": 365,
+                        "width": 488
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2354,
+                            "x": 365
+                        },
+                        {
+                            "y": 2354,
+                            "x": 853
+                        },
+                        {
+                            "y": 2417,
+                            "x": 853
+                        },
+                        {
+                            "y": 2417,
+                            "x": 365
+                        }
+                    ],
+                    "text": "PAASI PARUPPU TKG"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2354,
+                    "x": 365
+                },
+                {
+                    "y": 2354,
+                    "x": 853
+                },
+                {
+                    "y": 2417,
+                    "x": 853
+                },
+                {
+                    "y": 2417,
+                    "x": 365
+                }
+            ],
+            "text": "PAASI PARUPPU TKG"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2781,
+                "height": 55,
+                "left": 354,
+                "width": 381
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2781,
+                                "height": 55,
+                                "left": 354,
+                                "width": 320
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2781,
+                                    "x": 354
+                                },
+                                {
+                                    "y": 2781,
+                                    "x": 674
+                                },
+                                {
+                                    "y": 2836,
+                                    "x": 674
+                                },
+                                {
+                                    "y": 2836,
+                                    "x": 354
+                                }
+                            ],
+                            "text": "No.0f.Items"
+                        },
+                        {
+                            "frame": {
+                                "top": 2781,
+                                "height": 55,
+                                "left": 706,
+                                "width": 29
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2781,
+                                    "x": 706
+                                },
+                                {
+                                    "y": 2781,
+                                    "x": 735
+                                },
+                                {
+                                    "y": 2836,
+                                    "x": 735
+                                },
+                                {
+                                    "y": 2836,
+                                    "x": 706
+                                }
+                            ],
+                            "text": "3"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2781,
+                        "height": 55,
+                        "left": 354,
+                        "width": 381
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2781,
+                            "x": 354
+                        },
+                        {
+                            "y": 2781,
+                            "x": 735
+                        },
+                        {
+                            "y": 2836,
+                            "x": 735
+                        },
+                        {
+                            "y": 2836,
+                            "x": 354
+                        }
+                    ],
+                    "text": "No.0f.Items 3"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2781,
+                    "x": 354
+                },
+                {
+                    "y": 2781,
+                    "x": 735
+                },
+                {
+                    "y": 2836,
+                    "x": 735
+                },
+                {
+                    "y": 2836,
+                    "x": 354
+                }
+            ],
+            "text": "No.0f.Items 3"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2286,
+                "height": 51,
+                "left": 801,
+                "width": 138
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "am"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2286,
+                                "height": 51,
+                                "left": 801,
+                                "width": 138
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2286,
+                                    "x": 801
+                                },
+                                {
+                                    "y": 2286,
+                                    "x": 939
+                                },
+                                {
+                                    "y": 2337,
+                                    "x": 939
+                                },
+                                {
+                                    "y": 2337,
+                                    "x": 801
+                                }
+                            ],
+                            "text": "1.000"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2286,
+                        "height": 51,
+                        "left": 801,
+                        "width": 138
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2286,
+                            "x": 801
+                        },
+                        {
+                            "y": 2286,
+                            "x": 939
+                        },
+                        {
+                            "y": 2337,
+                            "x": 939
+                        },
+                        {
+                            "y": 2337,
+                            "x": 801
+                        }
+                    ],
+                    "text": "1.000"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2286,
+                    "x": 801
+                },
+                {
+                    "y": 2286,
+                    "x": 939
+                },
+                {
+                    "y": 2337,
+                    "x": 939
+                },
+                {
+                    "y": 2337,
+                    "x": 801
+                }
+            ],
+            "text": "1.000"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 1574,
+                "height": 137,
+                "left": 1143,
+                "width": 494
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1574,
+                                "height": 128,
+                                "left": 1143,
+                                "width": 121
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1574,
+                                    "x": 1146
+                                },
+                                {
+                                    "y": 1576,
+                                    "x": 1264
+                                },
+                                {
+                                    "y": 1702,
+                                    "x": 1261
+                                },
+                                {
+                                    "y": 1700,
+                                    "x": 1143
+                                }
+                            ],
+                            "text": "Date"
+                        },
+                        {
+                            "frame": {
+                                "top": 1578,
+                                "height": 125,
+                                "left": 1308,
+                                "width": 39
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1578,
+                                    "x": 1311
+                                },
+                                {
+                                    "y": 1578,
+                                    "x": 1347
+                                },
+                                {
+                                    "y": 1703,
+                                    "x": 1344
+                                },
+                                {
+                                    "y": 1703,
+                                    "x": 1308
+                                }
+                            ],
+                            "text": ":"
+                        },
+                        {
+                            "frame": {
+                                "top": 1579,
+                                "height": 132,
+                                "left": 1346,
+                                "width": 291
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1579,
+                                    "x": 1349
+                                },
+                                {
+                                    "y": 1585,
+                                    "x": 1637
+                                },
+                                {
+                                    "y": 1711,
+                                    "x": 1634
+                                },
+                                {
+                                    "y": 1705,
+                                    "x": 1346
+                                }
+                            ],
+                            "text": "27/08/2026"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1574,
+                        "height": 137,
+                        "left": 1143,
+                        "width": 494
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1574,
+                            "x": 1146
+                        },
+                        {
+                            "y": 1585,
+                            "x": 1637
+                        },
+                        {
+                            "y": 1711,
+                            "x": 1634
+                        },
+                        {
+                            "y": 1700,
+                            "x": 1143
+                        }
+                    ],
+                    "text": "Date : 27/08/2026"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 1574,
+                    "x": 1146
+                },
+                {
+                    "y": 1585,
+                    "x": 1637
+                },
+                {
+                    "y": 1711,
+                    "x": 1634
+                },
+                {
+                    "y": 1700,
+                    "x": 1143
+                }
+            ],
+            "text": "Date : 27/08/2026"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 1707,
+                "height": 75,
+                "left": 1146,
+                "width": 430
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1707,
+                                "height": 67,
+                                "left": 1146,
+                                "width": 115
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1707,
+                                    "x": 1148
+                                },
+                                {
+                                    "y": 1709,
+                                    "x": 1261
+                                },
+                                {
+                                    "y": 1774,
+                                    "x": 1259
+                                },
+                                {
+                                    "y": 1772,
+                                    "x": 1146
+                                }
+                            ],
+                            "text": "Tine"
+                        },
+                        {
+                            "frame": {
+                                "top": 1711,
+                                "height": 64,
+                                "left": 1311,
+                                "width": 20
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1711,
+                                    "x": 1313
+                                },
+                                {
+                                    "y": 1711,
+                                    "x": 1331
+                                },
+                                {
+                                    "y": 1775,
+                                    "x": 1329
+                                },
+                                {
+                                    "y": 1775,
+                                    "x": 1311
+                                }
+                            ],
+                            "text": ":"
+                        },
+                        {
+                            "frame": {
+                                "top": 1712,
+                                "height": 70,
+                                "left": 1352,
+                                "width": 224
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1712,
+                                    "x": 1354
+                                },
+                                {
+                                    "y": 1717,
+                                    "x": 1576
+                                },
+                                {
+                                    "y": 1782,
+                                    "x": 1574
+                                },
+                                {
+                                    "y": 1777,
+                                    "x": 1352
+                                }
+                            ],
+                            "text": "10:15:AM"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1707,
+                        "height": 75,
+                        "left": 1146,
+                        "width": 430
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1707,
+                            "x": 1148
+                        },
+                        {
+                            "y": 1717,
+                            "x": 1576
+                        },
+                        {
+                            "y": 1782,
+                            "x": 1574
+                        },
+                        {
+                            "y": 1772,
+                            "x": 1146
+                        }
+                    ],
+                    "text": "Tine : 10:15:AM"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 1707,
+                    "x": 1148
+                },
+                {
+                    "y": 1717,
+                    "x": 1576
+                },
+                {
+                    "y": 1782,
+                    "x": 1574
+                },
+                {
+                    "y": 1772,
+                    "x": 1146
+                }
+            ],
+            "text": "Tine : 10:15:AM"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 1926,
+                "height": 50,
+                "left": 1116,
+                "width": 633
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "und-Latn"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 1926,
+                                "height": 50,
+                                "left": 1116,
+                                "width": 88
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1926,
+                                    "x": 1116
+                                },
+                                {
+                                    "y": 1926,
+                                    "x": 1204
+                                },
+                                {
+                                    "y": 1976,
+                                    "x": 1204
+                                },
+                                {
+                                    "y": 1976,
+                                    "x": 1116
+                                }
+                            ],
+                            "text": "MRP"
+                        },
+                        {
+                            "frame": {
+                                "top": 1926,
+                                "height": 48,
+                                "left": 1351,
+                                "width": 115
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1926,
+                                    "x": 1351
+                                },
+                                {
+                                    "y": 1926,
+                                    "x": 1466
+                                },
+                                {
+                                    "y": 1974,
+                                    "x": 1466
+                                },
+                                {
+                                    "y": 1974,
+                                    "x": 1351
+                                }
+                            ],
+                            "text": "Rate"
+                        },
+                        {
+                            "frame": {
+                                "top": 1928,
+                                "height": 46,
+                                "left": 1582,
+                                "width": 167
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 1928,
+                                    "x": 1582
+                                },
+                                {
+                                    "y": 1928,
+                                    "x": 1749
+                                },
+                                {
+                                    "y": 1974,
+                                    "x": 1749
+                                },
+                                {
+                                    "y": 1974,
+                                    "x": 1582
+                                }
+                            ],
+                            "text": "Amount"
+                        }
+                    ],
+                    "frame": {
+                        "top": 1926,
+                        "height": 50,
+                        "left": 1116,
+                        "width": 633
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 1926,
+                            "x": 1116
+                        },
+                        {
+                            "y": 1926,
+                            "x": 1749
+                        },
+                        {
+                            "y": 1976,
+                            "x": 1749
+                        },
+                        {
+                            "y": 1976,
+                            "x": 1116
+                        }
+                    ],
+                    "text": "MRP Rate Amount"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 1926,
+                    "x": 1116
+                },
+                {
+                    "y": 1926,
+                    "x": 1749
+                },
+                {
+                    "y": 1976,
+                    "x": 1749
+                },
+                {
+                    "y": 1976,
+                    "x": 1116
+                }
+            ],
+            "text": "MRP Rate Amount"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2138,
+                "height": 56,
+                "left": 1030,
+                "width": 702
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "am"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2141,
+                                "height": 53,
+                                "left": 1030,
+                                "width": 179
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2141,
+                                    "x": 1030
+                                },
+                                {
+                                    "y": 2141,
+                                    "x": 1209
+                                },
+                                {
+                                    "y": 2194,
+                                    "x": 1209
+                                },
+                                {
+                                    "y": 2194,
+                                    "x": 1030
+                                }
+                            ],
+                            "text": "200.00"
+                        },
+                        {
+                            "frame": {
+                                "top": 2141,
+                                "height": 53,
+                                "left": 1302,
+                                "width": 171
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2141,
+                                    "x": 1302
+                                },
+                                {
+                                    "y": 2141,
+                                    "x": 1473
+                                },
+                                {
+                                    "y": 2194,
+                                    "x": 1473
+                                },
+                                {
+                                    "y": 2194,
+                                    "x": 1302
+                                }
+                            ],
+                            "text": "150.00"
+                        },
+                        {
+                            "frame": {
+                                "top": 2138,
+                                "height": 52,
+                                "left": 1565,
+                                "width": 167
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2138,
+                                    "x": 1565
+                                },
+                                {
+                                    "y": 2138,
+                                    "x": 1732
+                                },
+                                {
+                                    "y": 2190,
+                                    "x": 1732
+                                },
+                                {
+                                    "y": 2190,
+                                    "x": 1565
+                                }
+                            ],
+                            "text": "150.00"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2138,
+                        "height": 56,
+                        "left": 1030,
+                        "width": 702
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2138,
+                            "x": 1030
+                        },
+                        {
+                            "y": 2138,
+                            "x": 1732
+                        },
+                        {
+                            "y": 2194,
+                            "x": 1732
+                        },
+                        {
+                            "y": 2194,
+                            "x": 1030
+                        }
+                    ],
+                    "text": "200.00 150.00 150.00"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2138,
+                    "x": 1030
+                },
+                {
+                    "y": 2138,
+                    "x": 1732
+                },
+                {
+                    "y": 2194,
+                    "x": 1732
+                },
+                {
+                    "y": 2194,
+                    "x": 1030
+                }
+            ],
+            "text": "200.00 150.00 150.00"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2572,
+                "height": 107,
+                "left": 739,
+                "width": 345
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2572,
+                                "height": 104,
+                                "left": 739,
+                                "width": 83
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2572,
+                                    "x": 740
+                                },
+                                {
+                                    "y": 2572,
+                                    "x": 822
+                                },
+                                {
+                                    "y": 2676,
+                                    "x": 821
+                                },
+                                {
+                                    "y": 2676,
+                                    "x": 739
+                                }
+                            ],
+                            "text": "Net"
+                        },
+                        {
+                            "frame": {
+                                "top": 2573,
+                                "height": 105,
+                                "left": 853,
+                                "width": 176
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2573,
+                                    "x": 854
+                                },
+                                {
+                                    "y": 2574,
+                                    "x": 1029
+                                },
+                                {
+                                    "y": 2678,
+                                    "x": 1028
+                                },
+                                {
+                                    "y": 2677,
+                                    "x": 853
+                                }
+                            ],
+                            "text": "Anount"
+                        },
+                        {
+                            "frame": {
+                                "top": 2576,
+                                "height": 103,
+                                "left": 1071,
+                                "width": 13
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2576,
+                                    "x": 1072
+                                },
+                                {
+                                    "y": 2576,
+                                    "x": 1084
+                                },
+                                {
+                                    "y": 2679,
+                                    "x": 1083
+                                },
+                                {
+                                    "y": 2679,
+                                    "x": 1071
+                                }
+                            ],
+                            "text": ":"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2572,
+                        "height": 107,
+                        "left": 739,
+                        "width": 345
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2572,
+                            "x": 740
+                        },
+                        {
+                            "y": 2575,
+                            "x": 1084
+                        },
+                        {
+                            "y": 2679,
+                            "x": 1083
+                        },
+                        {
+                            "y": 2676,
+                            "x": 739
+                        }
+                    ],
+                    "text": "Net Anount :"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2572,
+                    "x": 740
+                },
+                {
+                    "y": 2575,
+                    "x": 1084
+                },
+                {
+                    "y": 2679,
+                    "x": 1083
+                },
+                {
+                    "y": 2676,
+                    "x": 739
+                }
+            ],
+            "text": "Net Anount :"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2263,
+                "height": 84,
+                "left": 1029,
+                "width": 445
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "am"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2263,
+                                "height": 79,
+                                "left": 1029,
+                                "width": 198
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2263,
+                                    "x": 1031
+                                },
+                                {
+                                    "y": 2266,
+                                    "x": 1227
+                                },
+                                {
+                                    "y": 2342,
+                                    "x": 1225
+                                },
+                                {
+                                    "y": 2339,
+                                    "x": 1029
+                                }
+                            ],
+                            "text": "200.00"
+                        },
+                        {
+                            "frame": {
+                                "top": 2268,
+                                "height": 79,
+                                "left": 1287,
+                                "width": 187
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2268,
+                                    "x": 1289
+                                },
+                                {
+                                    "y": 2271,
+                                    "x": 1474
+                                },
+                                {
+                                    "y": 2347,
+                                    "x": 1472
+                                },
+                                {
+                                    "y": 2344,
+                                    "x": 1287
+                                }
+                            ],
+                            "text": "140.00"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2263,
+                        "height": 84,
+                        "left": 1029,
+                        "width": 445
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2263,
+                            "x": 1031
+                        },
+                        {
+                            "y": 2271,
+                            "x": 1474
+                        },
+                        {
+                            "y": 2347,
+                            "x": 1472
+                        },
+                        {
+                            "y": 2339,
+                            "x": 1029
+                        }
+                    ],
+                    "text": "200.00 140.00"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2263,
+                    "x": 1031
+                },
+                {
+                    "y": 2271,
+                    "x": 1474
+                },
+                {
+                    "y": 2347,
+                    "x": 1472
+                },
+                {
+                    "y": 2339,
+                    "x": 1029
+                }
+            ],
+            "text": "200.00 140.00"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2423,
+                "height": 63,
+                "left": 801,
+                "width": 405
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "am"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2426,
+                                "height": 56,
+                                "left": 801,
+                                "width": 140
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2429,
+                                    "x": 801
+                                },
+                                {
+                                    "y": 2426,
+                                    "x": 941
+                                },
+                                {
+                                    "y": 2479,
+                                    "x": 941
+                                },
+                                {
+                                    "y": 2482,
+                                    "x": 801
+                                }
+                            ],
+                            "text": "1.000"
+                        },
+                        {
+                            "frame": {
+                                "top": 2425,
+                                "height": 57,
+                                "left": 1037,
+                                "width": 169
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2425,
+                                    "x": 1038
+                                },
+                                {
+                                    "y": 2426,
+                                    "x": 1206
+                                },
+                                {
+                                    "y": 2482,
+                                    "x": 1205
+                                },
+                                {
+                                    "y": 2481,
+                                    "x": 1037
+                                }
+                            ],
+                            "text": "160.00"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2423,
+                        "height": 63,
+                        "left": 801,
+                        "width": 405
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2427,
+                            "x": 801
+                        },
+                        {
+                            "y": 2423,
+                            "x": 1206
+                        },
+                        {
+                            "y": 2482,
+                            "x": 1206
+                        },
+                        {
+                            "y": 2486,
+                            "x": 801
+                        }
+                    ],
+                    "text": "1.000 160.00"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2427,
+                    "x": 801
+                },
+                {
+                    "y": 2423,
+                    "x": 1206
+                },
+                {
+                    "y": 2482,
+                    "x": 1206
+                },
+                {
+                    "y": 2486,
+                    "x": 801
+                }
+            ],
+            "text": "1.000 160.00"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2767,
+                "height": 71,
+                "left": 1001,
+                "width": 298
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "und-Latn"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2767,
+                                "height": 70,
+                                "left": 1001,
+                                "width": 132
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2767,
+                                    "x": 1002
+                                },
+                                {
+                                    "y": 2768,
+                                    "x": 1133
+                                },
+                                {
+                                    "y": 2837,
+                                    "x": 1132
+                                },
+                                {
+                                    "y": 2836,
+                                    "x": 1001
+                                }
+                            ],
+                            "text": "Total"
+                        },
+                        {
+                            "frame": {
+                                "top": 2768,
+                                "height": 69,
+                                "left": 1149,
+                                "width": 90
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2768,
+                                    "x": 1150
+                                },
+                                {
+                                    "y": 2768,
+                                    "x": 1239
+                                },
+                                {
+                                    "y": 2837,
+                                    "x": 1238
+                                },
+                                {
+                                    "y": 2837,
+                                    "x": 1149
+                                }
+                            ],
+                            "text": "Qty"
+                        },
+                        {
+                            "frame": {
+                                "top": 2770,
+                                "height": 68,
+                                "left": 1268,
+                                "width": 31
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2770,
+                                    "x": 1269
+                                },
+                                {
+                                    "y": 2770,
+                                    "x": 1299
+                                },
+                                {
+                                    "y": 2838,
+                                    "x": 1298
+                                },
+                                {
+                                    "y": 2838,
+                                    "x": 1268
+                                }
+                            ],
+                            "text": "3"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2767,
+                        "height": 71,
+                        "left": 1001,
+                        "width": 298
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2767,
+                            "x": 1002
+                        },
+                        {
+                            "y": 2769,
+                            "x": 1299
+                        },
+                        {
+                            "y": 2838,
+                            "x": 1298
+                        },
+                        {
+                            "y": 2836,
+                            "x": 1001
+                        }
+                    ],
+                    "text": "Total Qty 3"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2767,
+                    "x": 1002
+                },
+                {
+                    "y": 2769,
+                    "x": 1299
+                },
+                {
+                    "y": 2838,
+                    "x": 1298
+                },
+                {
+                    "y": 2836,
+                    "x": 1001
+                }
+            ],
+            "text": "Total Qty 3"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2848,
+                "height": 130,
+                "left": 351,
+                "width": 947
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2856,
+                                "height": 122,
+                                "left": 351,
+                                "width": 205
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2859,
+                                    "x": 351
+                                },
+                                {
+                                    "y": 2856,
+                                    "x": 555
+                                },
+                                {
+                                    "y": 2975,
+                                    "x": 556
+                                },
+                                {
+                                    "y": 2978,
+                                    "x": 352
+                                }
+                            ],
+                            "text": "Tutay's"
+                        },
+                        {
+                            "frame": {
+                                "top": 2854,
+                                "height": 121,
+                                "left": 587,
+                                "width": 176
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2856,
+                                    "x": 587
+                                },
+                                {
+                                    "y": 2854,
+                                    "x": 762
+                                },
+                                {
+                                    "y": 2973,
+                                    "x": 763
+                                },
+                                {
+                                    "y": 2975,
+                                    "x": 588
+                                }
+                            ],
+                            "text": "Saving"
+                        },
+                        {
+                            "frame": {
+                                "top": 2852,
+                                "height": 121,
+                                "left": 794,
+                                "width": 175
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2854,
+                                    "x": 794
+                                },
+                                {
+                                    "y": 2852,
+                                    "x": 968
+                                },
+                                {
+                                    "y": 2971,
+                                    "x": 969
+                                },
+                                {
+                                    "y": 2973,
+                                    "x": 795
+                                }
+                            ],
+                            "text": "Anut"
+                        },
+                        {
+                            "frame": {
+                                "top": 2848,
+                                "height": 122,
+                                "left": 1012,
+                                "width": 286
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2852,
+                                    "x": 1012
+                                },
+                                {
+                                    "y": 2848,
+                                    "x": 1297
+                                },
+                                {
+                                    "y": 2966,
+                                    "x": 1298
+                                },
+                                {
+                                    "y": 2970,
+                                    "x": 1013
+                                }
+                            ],
+                            "text": ":150.00"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2848,
+                        "height": 130,
+                        "left": 351,
+                        "width": 947
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2859,
+                            "x": 351
+                        },
+                        {
+                            "y": 2848,
+                            "x": 1297
+                        },
+                        {
+                            "y": 2967,
+                            "x": 1298
+                        },
+                        {
+                            "y": 2978,
+                            "x": 352
+                        }
+                    ],
+                    "text": "Tutay's Saving Anut :150.00"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2859,
+                    "x": 351
+                },
+                {
+                    "y": 2848,
+                    "x": 1297
+                },
+                {
+                    "y": 2967,
+                    "x": 1298
+                },
+                {
+                    "y": 2978,
+                    "x": 352
+                }
+            ],
+            "text": "Tutay's Saving Anut :150.00"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2279,
+                "height": 59,
+                "left": 1566,
+                "width": 166
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "am"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2279,
+                                "height": 59,
+                                "left": 1566,
+                                "width": 166
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2285,
+                                    "x": 1566
+                                },
+                                {
+                                    "y": 2279,
+                                    "x": 1731
+                                },
+                                {
+                                    "y": 2332,
+                                    "x": 1732
+                                },
+                                {
+                                    "y": 2338,
+                                    "x": 1567
+                                }
+                            ],
+                            "text": "140.00"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2279,
+                        "height": 59,
+                        "left": 1566,
+                        "width": 166
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2285,
+                            "x": 1566
+                        },
+                        {
+                            "y": 2279,
+                            "x": 1731
+                        },
+                        {
+                            "y": 2332,
+                            "x": 1732
+                        },
+                        {
+                            "y": 2338,
+                            "x": 1567
+                        }
+                    ],
+                    "text": "140.00"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2285,
+                    "x": 1566
+                },
+                {
+                    "y": 2279,
+                    "x": 1731
+                },
+                {
+                    "y": 2332,
+                    "x": 1732
+                },
+                {
+                    "y": 2338,
+                    "x": 1567
+                }
+            ],
+            "text": "140.00"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2422,
+                "height": 65,
+                "left": 1301,
+                "width": 435
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "am"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2425,
+                                "height": 62,
+                                "left": 1301,
+                                "width": 168
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2428,
+                                    "x": 1301
+                                },
+                                {
+                                    "y": 2425,
+                                    "x": 1469
+                                },
+                                {
+                                    "y": 2484,
+                                    "x": 1469
+                                },
+                                {
+                                    "y": 2487,
+                                    "x": 1301
+                                }
+                            ],
+                            "text": "120.00"
+                        },
+                        {
+                            "frame": {
+                                "top": 2429,
+                                "height": 53,
+                                "left": 1567,
+                                "width": 170
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2429,
+                                    "x": 1567
+                                },
+                                {
+                                    "y": 2429,
+                                    "x": 1737
+                                },
+                                {
+                                    "y": 2482,
+                                    "x": 1737
+                                },
+                                {
+                                    "y": 2482,
+                                    "x": 1567
+                                }
+                            ],
+                            "text": "120.00"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2422,
+                        "height": 65,
+                        "left": 1301,
+                        "width": 435
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2427,
+                            "x": 1301
+                        },
+                        {
+                            "y": 2422,
+                            "x": 1736
+                        },
+                        {
+                            "y": 2482,
+                            "x": 1736
+                        },
+                        {
+                            "y": 2487,
+                            "x": 1301
+                        }
+                    ],
+                    "text": "120.00 120.00"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2427,
+                    "x": 1301
+                },
+                {
+                    "y": 2422,
+                    "x": 1736
+                },
+                {
+                    "y": 2482,
+                    "x": 1736
+                },
+                {
+                    "y": 2487,
+                    "x": 1301
+                }
+            ],
+            "text": "120.00 120.00"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 2574,
+                "height": 105,
+                "left": 1328,
+                "width": 345
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "am"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 2574,
+                                "height": 105,
+                                "left": 1328,
+                                "width": 345
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 2574,
+                                    "x": 1328
+                                },
+                                {
+                                    "y": 2574,
+                                    "x": 1673
+                                },
+                                {
+                                    "y": 2679,
+                                    "x": 1673
+                                },
+                                {
+                                    "y": 2679,
+                                    "x": 1328
+                                }
+                            ],
+                            "text": "410.00"
+                        }
+                    ],
+                    "frame": {
+                        "top": 2574,
+                        "height": 105,
+                        "left": 1328,
+                        "width": 345
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 2574,
+                            "x": 1328
+                        },
+                        {
+                            "y": 2574,
+                            "x": 1673
+                        },
+                        {
+                            "y": 2679,
+                            "x": 1673
+                        },
+                        {
+                            "y": 2679,
+                            "x": 1328
+                        }
+                    ],
+                    "text": "410.00"
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 2574,
+                    "x": 1328
+                },
+                {
+                    "y": 2574,
+                    "x": 1673
+                },
+                {
+                    "y": 2679,
+                    "x": 1673
+                },
+                {
+                    "y": 2679,
+                    "x": 1328
+                }
+            ],
+            "text": "410.00"
+        },
+        {
+            "recognizedLanguages": [
+                {
+                    "languageCode": "und"
+                }
+            ],
+            "frame": {
+                "top": 3126,
+                "height": 62,
+                "left": 620,
+                "width": 879
+            },
+            "lines": [
+                {
+                    "recognizedLanguages": [
+                        {
+                            "languageCode": "en"
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "frame": {
+                                "top": 3126,
+                                "height": 62,
+                                "left": 620,
+                                "width": 146
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 3126,
+                                    "x": 620
+                                },
+                                {
+                                    "y": 3126,
+                                    "x": 766
+                                },
+                                {
+                                    "y": 3188,
+                                    "x": 766
+                                },
+                                {
+                                    "y": 3188,
+                                    "x": 620
+                                }
+                            ],
+                            "text": "Thank"
+                        },
+                        {
+                            "frame": {
+                                "top": 3126,
+                                "height": 62,
+                                "left": 798,
+                                "width": 88
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 3126,
+                                    "x": 798
+                                },
+                                {
+                                    "y": 3126,
+                                    "x": 886
+                                },
+                                {
+                                    "y": 3188,
+                                    "x": 886
+                                },
+                                {
+                                    "y": 3188,
+                                    "x": 798
+                                }
+                            ],
+                            "text": "You"
+                        },
+                        {
+                            "frame": {
+                                "top": 3126,
+                                "height": 62,
+                                "left": 922,
+                                "width": 257
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 3126,
+                                    "x": 922
+                                },
+                                {
+                                    "y": 3126,
+                                    "x": 1179
+                                },
+                                {
+                                    "y": 3188,
+                                    "x": 1179
+                                },
+                                {
+                                    "y": 3188,
+                                    "x": 922
+                                }
+                            ],
+                            "text": "!!!.Visit"
+                        },
+                        {
+                            "frame": {
+                                "top": 3126,
+                                "height": 62,
+                                "left": 1211,
+                                "width": 149
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 3126,
+                                    "x": 1211
+                                },
+                                {
+                                    "y": 3126,
+                                    "x": 1360
+                                },
+                                {
+                                    "y": 3188,
+                                    "x": 1360
+                                },
+                                {
+                                    "y": 3188,
+                                    "x": 1211
+                                }
+                            ],
+                            "text": "Again"
+                        },
+                        {
+                            "frame": {
+                                "top": 3126,
+                                "height": 62,
+                                "left": 1397,
+                                "width": 102
+                            },
+                            "cornerPoints": [
+                                {
+                                    "y": 3126,
+                                    "x": 1397
+                                },
+                                {
+                                    "y": 3126,
+                                    "x": 1499
+                                },
+                                {
+                                    "y": 3188,
+                                    "x": 1499
+                                },
+                                {
+                                    "y": 3188,
+                                    "x": 1397
+                                }
+                            ],
+                            "text": "!!!."
+                        }
+                    ],
+                    "frame": {
+                        "top": 3126,
+                        "height": 62,
+                        "left": 620,
+                        "width": 879
+                    },
+                    "cornerPoints": [
+                        {
+                            "y": 3126,
+                            "x": 620
+                        },
+                        {
+                            "y": 3126,
+                            "x": 1499
+                        },
+                        {
+                            "y": 3188,
+                            "x": 1499
+                        },
+                        {
+                            "y": 3188,
+                            "x": 620
+                        }
+                    ],
+                    "text": "Thank You !!!.Visit Again !!!."
+                }
+            ],
+            "cornerPoints": [
+                {
+                    "y": 3126,
+                    "x": 620
+                },
+                {
+                    "y": 3126,
+                    "x": 1499
+                },
+                {
+                    "y": 3188,
+                    "x": 1499
+                },
+                {
+                    "y": 3188,
+                    "x": 620
+                }
+            ],
+            "text": "Thank You !!!.Visit Again !!!."
+        }
+    ],
+    "text": "SRI SUDALAI MADASMAMY THUNAI\nSRI PATHRAKALIAMMAN THUNAI\nMAHESH STORES/RICE MANDY\nNO.258, SUNNAMBU KOLATHUR MAIN ROAD,\nVIDUTHALAI NAGAR, KOVILAMBAKKAM, CHENNAI - 129.\nNEAR BY HAXHORTH NAGAR\nGSTIN: 33000PH4653J1ZG\nPH: 8608485804 / 9345472597\nBill No -86\nCashier : MAHESH\nIten Nane\nPAYTH Bill\nULUTHAM PARUPPU 1KG\nQty\n1.000\nTHUVARAN PARUPU1 KG\nPAASI PARUPPU TKG\nNo.0f.Items 3\n1.000\nDate : 27/08/2026\nTine : 10:15:AM\nMRP Rate Amount\n200.00 150.00 150.00\nNet Anount :\n200.00 140.00\n1.000 160.00\nTotal Qty 3\nTutay's Saving Anut :150.00\n140.00\n120.00 120.00\n410.00\nThank You !!!.Visit Again !!!."
+}

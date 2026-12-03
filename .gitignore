@@ -1,0 +1,58 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+!.env.neon.example
+*service-account*.json
+*firebase-adminsdk*.json
+google-services.json
+GoogleService-Info.plist
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# App (Expo / React Native)
+app/node_modules/
+app/.expo/
+app/dist/
+app/dist-android/
+app/web-build/
+app/expo-env.d.ts
+app/android/
+app/ios/
+app/.kotlin/
+app/.eas/
+app/*.jks
+app/*.p8
+app/*.p12
+app/*.key
+app/*.mobileprovision
+app/*.pem
+app/*.tsbuildinfo
+app/.metro-health-check*
+app/npm-debug.*
+app/yarn-debug.*
+app/yarn-error.*
+
+# Backend (Python / FastAPI / Vercel)
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.py[oc]
+backend/build/
+backend/dist/
+backend/wheels/
+backend/*.egg-info
+backend/.venv/
+backend/.uv-cache/
+backend/.pytest_cache/
+backend/.vercel/
+backend/*.db
+backend/logs/
+backend/*/logs/*
+
+# Monitoring
+monitoring/__pycache__/
