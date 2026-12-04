@@ -6,6 +6,7 @@ Drop your screenshots in this folder with the filenames below (or update the lin
 - `app-scan-review.png` — Receipt OCR capture & editable item review
 - `app-nutrition-score.png` — Item nutrition score, USDA match & allergen alerts
 - `app-reports.png` — Weekly / monthly nutrition & spending reports
-- `monitoring-llm-cost.png` — Metabase LLM cost & usage dashboard
-- `monitoring-pipeline-quality.png` — Metabase pipeline quality & product analytics dashboard
+- `monitoring-llm-usage.png` — Metabase LLM Cost & Reliability tab
+- `monitoring-product_usage.png` — Metabase Product Usage tab
+- `monitoring-products_nutrients.png` — Metabase Products & Nutrition tab
 - `landing-hero.png` — EatSmart landing page hero & preview

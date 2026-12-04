@@ -22,6 +22,7 @@ HSN codes (usually 4-8 digits), serial numbers and tax-category numbers are NOT 
 FIELDS FOR EACH ITEM
 - raw_name: the full item name joined across any wrapped continuation lines, including any unit/size and typos.
 - name: raw_name with only these changes: fix obvious OCR typos in letters, and remove the whole size token (number and unit together, e.g. "1KG", "5KG", "500G", "1/2KG", "TKG", "KG", "250ML"). Keep the original language and spelling style. Do NOT translate, do NOT expand to another food name, do NOT guess what a word means.
+- category: classify the item into exactly one of: "Produce", "Dairy & Eggs", "Grains & Bakery", "Proteins & Pulses", "Snacks & Sweets", "Beverages", "Pantry & Condiments", "Prepared & Frozen", "Household & Personal Care", "Other".
 - pack_size: the number inside the size token of the name, written in the unit given in "unit". Examples: "ATTA 5KG" -> 5; "SUGAR 1KG" -> 1; "TURMERIC 500G" -> 500; "OIL 250ML" -> 250; "ALL 1/2KG" -> 0.5. A size token with no number ("ONION KG") means the item is sold loose by weight: pack_size is null. Never take pack_size from the Qty column or from any price column.
 - qty: the number from the Qty column only. It counts packs, or weight when pack_size is null. Never take qty from a number inside the name. Null if there is no Qty column.
 - unit: the unit of the size token, normalised to one of: "kg", "g", "l", "ml", "pcs". Examples: "1KG", "1/2KG", "KG", "TKG" -> "kg"; "500G" -> "g". If the name has no unit token, use "pcs" only when the bill shows a Qty column with whole numbers, otherwise null.
@@ -54,9 +55,9 @@ Tutay's Saving Anut : 12.00
 Output:
 {
   "items": [
-    {"raw_name": "SUGAR 1KG", "name": "SUGAR", "pack_size": 1, "qty": 2.0, "unit": "kg", "mrp": null, "rate": 44.0, "amount": 88.0},
-    {"raw_name": "AASHIRVAAD ATTA 5KG", "name": "AASHIRVAAD ATTA", "pack_size": 5, "qty": 1.0, "unit": "kg", "mrp": null, "rate": 295.0, "amount": 295.0},
-    {"raw_name": "CURRY LEAVES KG", "name": "CURRY LEAVES", "pack_size": null, "qty": 0.25, "unit": "kg", "mrp": null, "rate": 80.0, "amount": 20.0}
+    {"raw_name": "SUGAR 1KG", "name": "SUGAR", "category": "Pantry & Condiments", "pack_size": 1, "qty": 2.0, "unit": "kg", "mrp": null, "rate": 44.0, "amount": 88.0},
+    {"raw_name": "AASHIRVAAD ATTA 5KG", "name": "AASHIRVAAD ATTA", "category": "Grains & Bakery", "pack_size": 5, "qty": 1.0, "unit": "kg", "mrp": null, "rate": 295.0, "amount": 295.0},
+    {"raw_name": "CURRY LEAVES KG", "name": "CURRY LEAVES", "category": "Produce", "pack_size": null, "qty": 0.25, "unit": "kg", "mrp": null, "rate": 80.0, "amount": 20.0}
   ],
   "net_amount": 403.0,
   "total_items": 3
@@ -74,8 +75,8 @@ BILL TOTAL : 613.00
 Output:
 {
   "items": [
-    {"raw_name": "FREEDOM REFINED SUNFLOWER", "name": "FREEDOM REFINED SUNFLOWER", "pack_size": null, "qty": 3.0, "unit": "pcs", "mrp": 175.0, "rate": 175.0, "amount": 525.0},
-    {"raw_name": "DOUBLEHORSEMOC ALL1/2KG", "name": "DOUBLEHORSEMOC ALL", "pack_size": 0.5, "qty": 1.0, "unit": "kg", "mrp": 100.0, "rate": 88.0, "amount": 88.0}
+    {"raw_name": "FREEDOM REFINED SUNFLOWER", "name": "FREEDOM REFINED SUNFLOWER", "category": "Pantry & Condiments", "pack_size": null, "qty": 3.0, "unit": "pcs", "mrp": 175.0, "rate": 175.0, "amount": 525.0},
+    {"raw_name": "DOUBLEHORSEMOC ALL1/2KG", "name": "DOUBLEHORSEMOC ALL", "category": "Other", "pack_size": 0.5, "qty": 1.0, "unit": "kg", "mrp": 100.0, "rate": 88.0, "amount": 88.0}
   ],
   "net_amount": 613.0,
   "total_items": 2

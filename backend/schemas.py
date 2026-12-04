@@ -43,6 +43,7 @@ class Food(BaseModel):
 class ItemInput(StrictModel):
     name: str = Field(min_length=1, max_length=200)
     raw_name: str = Field(default="", max_length=500)
+    category: str | None = Field(default=None, max_length=64)
     quantity: float = Field(default=1, gt=0, le=10000)
     unit: str = Field(default="pcs", max_length=20)
     price: float | None = Field(default=None, ge=0, le=10000000)

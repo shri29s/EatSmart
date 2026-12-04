@@ -12,7 +12,7 @@ from firebase_admin import auth
 from authentication import current_user, firebase_app
 from database import session, User, Receipt, FoodCache
 from schemas import *
-from models import ReceiptItems, ExtractedNutrient
+from models import ReceiptItems, ExtractedNutrient, infer_category, normalize_category
 from nutrient import search_foods
 from food_matching import cached_foods, save_match, resolve, cache_prefix
 from nutrient_score import score_items
@@ -145,6 +145,7 @@ def _build_extracted_items(parsed: dict) -> list[Item]:
         entries.append({
             "name": name,
             "raw_name": str(raw.get("raw_name") or name)[:500],
+            "category": normalize_category(raw.get("category")) or infer_category(name),
             "qty": _clean_number(raw.get("qty"), 10000, True),
             "unit": str(raw.get("unit") or "pcs")[:20],
             "mrp": _clean_number(raw.get("mrp"), 10000000),
@@ -162,6 +163,7 @@ def _build_extracted_items(parsed: dict) -> list[Item]:
             id=str(uuid4()),
             name=e["name"],
             raw_name=e["raw_name"],
+            category=e["category"],
             quantity=e["qty"] or 1,
             unit=e["unit"],
             price=e["amount"],
@@ -277,13 +279,19 @@ def match_items(receipt, db, uid):
             continue
         records = cached[item.name]
         if records:
-            selected = records[0]['_cache']['selected_id']
+            meta = records[0].get('_cache', {})
+            selected = meta.get('selected_id')
         else:
-            records, selected, _ = found.get(item.name, ([], None, {}))
+            records, selected, meta = found.get(item.name, ([], None, {}))
         item.suggestions = [Food(**{k: v for k, v in food.items() if k != '_cache'}) for food in records]
         food = next((f for f in item.suggestions if f.id == selected), None)
         item.match_id = food.id if food else None
         item.match_confidence = food.confidence if food else None
+        if not item.category:
+            item.category = (
+                normalize_category(meta.get('category'))
+                or infer_category(item.name, food.name if food else None)
+            )
 
 
 def apply_scores(receipt: ReceiptOut, profile: Profile | None):
@@ -318,6 +326,13 @@ def confirm(receipt_id: str, body: Review, uid: str = Depends(current_user), db:
         seen.add(incoming.id)
         old = previous.get(incoming.id)
         values = incoming.model_dump(exclude={"id"})
+        if values.get("category") is None:
+            if old and old.name.casefold() == incoming.name.casefold() and old.category:
+                values["category"] = old.category
+            else:
+                values["category"] = infer_category(incoming.name)
+        else:
+            values["category"] = normalize_category(values["category"]) or values["category"]
         if old and old.match_id is not None and old.name.casefold() == incoming.name.casefold() and old.unit == incoming.unit:
             item = old.model_copy(update=values)
         else:

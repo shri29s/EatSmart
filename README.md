@@ -47,10 +47,12 @@ flowchart LR
 
 ### Monitoring Dashboard (`monitoring/`)
 
-| LLM Cost & Token Usage | Pipeline Quality & Product Analytics |
-| :---: | :---: |
-| ![Metabase LLM Cost Dashboard](./docs/images/monitoring-llm-cost.png) | ![Metabase Pipeline Quality Dashboard](./docs/images/monitoring-pipeline-quality.png) |
-| *Daily LLM calls, token spend, and per-user quotas (`01_llm_cost.sql`).* | *Extraction/matching quality and product metrics (`04_pipeline_quality.sql`).* |
+Unified **`EatSmart Monitoring`** Metabase dashboard with 4 tabs (`LLM Cost & Reliability`, `Product Usage`, `Products & Nutrition`, `Pipeline Quality`):
+
+| LLM Cost & Reliability | Product Usage | Products & Nutrition |
+| :---: | :---: | :---: |
+| ![Metabase LLM Cost & Reliability Tab](./docs/images/monitoring-llm-usage.png) | ![Metabase Product Usage Tab](./docs/images/monitoring-product_usage.png) | ![Metabase Products & Nutrition Tab](./docs/images/monitoring-products_nutrients.png) |
+| *LLM calls, latency, token breakdown, and spend (`01_llm_cost.sql`).* | *DAU/WAU, processing funnel, and scan activity (`02_product_usage.sql`).* | *Categories, health buckets, spend, and unmatched items (`03_products.sql`).* |
 
 ### Landing Page (`landing/`)
 
@@ -180,7 +182,11 @@ docker compose -f docker-compose.neon.yml up -d
 #### Step D: Connect Main DB & Load Dashboards
 1. Open Metabase (`http://localhost:3000` or your deployed Metabase URL) and complete initial setup.
 2. Go to **Admin → Databases → Add database** and connect your **main** Neon Postgres database using the `metabase_ro` credentials.
-3. Create dashboard cards from [`monitoring/dashboards/metabase/`](./monitoring/dashboards/metabase):
+3. Run [`monitoring/setup_metabase.py`](./monitoring/setup_metabase.py) to create or update the unified **`EatSmart Monitoring`** dashboard (4 tabs, 32 cards) automatically using credentials from `monitoring/.env`:
+   ```bash
+   python monitoring/setup_metabase.py --update
+   ```
+   Or create cards manually from [`monitoring/dashboards/metabase/`](./monitoring/dashboards/metabase):
    - `01_llm_cost.sql`
    - `02_product_usage.sql`
    - `03_products.sql`

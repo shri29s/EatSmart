@@ -203,7 +203,9 @@ def test_receipt_lifecycle_syncs_receipt_items(monkeypatch):
                 assert set(rows) == {"Apple", "Soda"}
                 assert rows["Apple"].match_id == "1"
                 assert rows["Apple"].match_confidence == pytest.approx(0.92)
+                assert rows["Apple"].category == "Produce"
                 assert rows["Apple"].user_corrected is False
+                assert rows["Soda"].category == "Beverages"
                 assert rows["Soda"].match_confidence == pytest.approx(0.55)
                 assert rows["Soda"].user_corrected is False
 
@@ -222,7 +224,9 @@ def test_receipt_lifecycle_syncs_receipt_items(monkeypatch):
             with factory() as db:
                 rows = {r.name: r for r in db.scalars(select(ReceiptItemRow).where(ReceiptItemRow.receipt_id == rid))}
                 assert set(rows) == {"Apple", "Banana"}
+                assert rows["Apple"].category == "Produce"
                 assert rows["Apple"].user_corrected is False
+                assert rows["Banana"].category == "Produce"
                 assert rows["Banana"].user_corrected is True
 
             # Match: override Apple's food match -> marks Apple as user_corrected.
@@ -298,8 +302,66 @@ def test_backfill_receipt_items():
         assert len(rows) == 1
         assert rows[0].receipt_id == "r1"
         assert rows[0].name == "Milk"
+        assert rows[0].category == "Dairy & Eggs"
         assert rows[0].match_id == "10"
         assert rows[0].match_confidence == pytest.approx(0.88)
         assert rows[0].score == pytest.approx(75.0)
         assert rows[0].bucket == "healthy"
         assert rows[0].user_corrected is True
+
+
+def test_extracted_category_is_preserved_for_unmatched_items(monkeypatch):
+    from fastapi.testclient import TestClient
+    from sqlalchemy import event
+    from sqlalchemy.pool import StaticPool
+    import app as application
+    import mvp
+    from authentication import current_user
+    from database import session
+
+    engine = create_engine("sqlite://", connect_args={"check_same_thread": False}, poolclass=StaticPool)
+    @event.listens_for(engine, "connect")
+    def _fk_on(dbapi_conn, _):
+        dbapi_conn.execute("PRAGMA foreign_keys=ON")
+
+    Base.metadata.create_all(engine)
+    factory = sessionmaker(engine, expire_on_commit=False)
+    with factory() as db:
+        db.add(Plan(id="free", name="Free"))
+        db.commit()
+
+    def db_dep():
+        with factory() as db:
+            yield db
+
+    monkeypatch.setattr(application, "engine", engine)
+    monkeypatch.setenv("GROQ_API", "test-key")
+    monkeypatch.setattr(
+        mvp.client.chat.completions,
+        "create",
+        lambda **kwargs: SimpleNamespace(
+            choices=[SimpleNamespace(finish_reason="stop", message=SimpleNamespace(content='{"items": [{"raw_name": "VIM BAR 200G", "name": "Vim Bar", "category": "Household & Personal Care", "qty": 1, "unit": "pcs", "amount": 25}], "net_amount": 25, "total_items": 1}'))],
+            usage=SimpleNamespace(prompt_tokens=10, completion_tokens=5),
+        ),
+    )
+
+    async def search(name):
+        return []
+
+    monkeypatch.setattr(mvp, "search_foods", search)
+    application.app.dependency_overrides[session] = db_dep
+    application.app.dependency_overrides[current_user] = lambda: "alice"
+    try:
+        with TestClient(application.app) as client:
+            resp = client.post("/receipts", json={"raw_ocr_text": "VIM BAR 200G 25", "purchased_at": "2026-12-03"})
+            assert resp.status_code == 201
+            data = resp.json()
+            assert data["items"][0]["category"] == "Household & Personal Care"
+            with factory() as db:
+                row = db.scalar(select(ReceiptItemRow).where(ReceiptItemRow.receipt_id == data["id"]))
+                assert row is not None
+                assert row.category == "Household & Personal Care"
+                assert row.match_id is None
+    finally:
+        application.app.dependency_overrides.clear()
+        engine.dispose()

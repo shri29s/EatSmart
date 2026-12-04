@@ -23,5 +23,6 @@ def product_identity(name):
         if words & markers and words <= base | markers:
             return {'brand': 'Aavin', 'query': 'milk whole', 'variant': variant,
                     'food_name': 'plain dairy milk', 'generic_estimate': True,
+                    'category': 'Dairy & Eggs',
                     'identity_source': 'indian_product_catalog_v1'}
     return None

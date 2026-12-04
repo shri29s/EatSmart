@@ -13,6 +13,7 @@ from uuid import NAMESPACE_OID, uuid4, uuid5
 from sqlalchemy import delete, select
 
 from database import LlmCall, ReceiptItemRow, UserLlmDaily
+from models import infer_category, normalize_category
 
 T = TypeVar("T")
 
@@ -218,12 +219,24 @@ def sync_receipt_items(
         existing = existing_rows.get(row_id)
         was_corrected = False if (reset_corrections or existing is None) else existing.user_corrected
         is_corrected = was_corrected or (item.id in corrected)
+        matched_name = None
+        suggestions = getattr(item, "suggestions", None) or []
+        if item.match_id is not None and suggestions:
+            matched = next((f for f in suggestions if f.id == item.match_id), None)
+            if matched is not None:
+                matched_name = matched.name
+        raw_category = getattr(item, "category", None)
+        category = (
+            normalize_category(raw_category)
+            or (str(raw_category).strip()[:64] if raw_category else None)
+            or infer_category(item.name, matched_name)
+        )
         values = {
             "receipt_id": receipt_id,
             "user_id": user_id,
             "raw_name": str(getattr(item, "raw_name", "") or item.name)[:500],
             "name": str(item.name)[:200],
-            "category": getattr(item, "category", None),
+            "category": category[:64] if category else None,
             "quantity": float(item.quantity),
             "unit": str(item.unit)[:20],
             "price": item.price,

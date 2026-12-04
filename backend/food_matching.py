@@ -10,6 +10,7 @@ import unicodedata
 from pydantic import BaseModel, Field
 from database import FoodCache
 from groq_api import client
+from models import ProductCategory
 from nutrient import normalize_query, NON_FOOD
 from indian_products import product_identity
 
@@ -21,6 +22,7 @@ class NormalizedFood(BaseModel):
     brand: str | None
     query: str | None = Field(description='Generic USDA search description, retaining preparation and variant')
     is_food: bool
+    category: ProductCategory | None = None
 
 
 class Normalizations(BaseModel):
@@ -120,6 +122,7 @@ async def resolve(names, search):
         'or condensed variants; Aavin ice cream is NOT milk. Brand alone is insufficient to identify a food. '
         'Preserve whole/split, raw/cooked, salted, sweetened, fat level and other meaningful variants. '
         'Do not guess an ambiguous identity or turn household products into food: return query null. '
+        'Also assign category from the schema enum (use "Household & Personal Care" for non-food household items). '
         'Do not invent nutrition or source IDs. Return each supplied index once.',
         unknown) if unknown else None
     interpretations = {n.index: n for n in normalized.items} if normalized else {}
@@ -129,12 +132,15 @@ async def resolve(names, search):
         interpretation = interpretations.get(index)
         identity = known[index]
         query = identity['query'] if identity else interpretation.query if interpretation else normalize_query(name)
+        category = identity.get('category') if identity else (interpretation.category if interpretation else None)
         if NON_FOOD.search(name.lower()) or (interpretation and not interpretation.is_food) or not query:
-            return [], None, {}
+            if NON_FOOD.search(name.lower()) and not category:
+                category = 'Household & Personal Care'
+            return [], None, {'category': category} if category else {}
         async with semaphore:
             foods = await search(query)
         return foods, reliable_id(foods), {**(identity or {}), 'brand': identity['brand'] if identity else interpretation.brand if interpretation else None,
-                                          'query': query, 'method': 'rules'}
+                                          'query': query, 'category': category, 'method': 'rules'}
 
     tasks = [asyncio.create_task(one(i, name)) for i, name in enumerate(names)]
     if not tasks:
