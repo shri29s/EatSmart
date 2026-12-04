@@ -25,7 +25,7 @@ flowchart LR
     API -->|LLM Extraction & Matching| Groq["Groq API"]
     API -->|Nutrition Lookup| USDA["USDA FoodData Central"]
     API -->|Read / Write| MainDB[("Neon Postgres (Main DB)")]
-    Metabase["monitoring/ (Metabase)"] -->|Read-Only Queries (metabase_ro)| MainDB
+    Metabase["monitoring/ (Metabase)"] -->|"Read-Only Queries (metabase_ro)"| MainDB
     Metabase -->|App State & Dashboards| MetaDB[("Neon Postgres (metabase_db)")]
 ```
 
