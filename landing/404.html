@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found | EatSmart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23183E32'/%3E%3Cpath d='M20 42c0-13 10-22 24-22 0 14-9 24-22 24h-2v-2z' fill='%23D8EC9C'/%3E%3Cpath d='M22 42c4-7 10-12 18-16' stroke='%23183E32' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"
+  />
+  <style>
+    .not-found-wrap {
+      min-height: calc(100vh - 160px);
+      display: grid;
+      place-items: center;
+      padding: 64px 0;
+    }
+
+    .not-found-card {
+      max-width: 540px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 44px 36px;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .not-found-card .eyebrow {
+      margin-bottom: 14px;
+    }
+
+    .not-found-card h1 {
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      margin-bottom: 14px;
+    }
+
+    .not-found-card p {
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+
+    .not-found-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="/" aria-label="EatSmart home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+            <path d="M5 19C5 10.5 11.5 5 19 5c0 7.5-5.5 14-14 14Z" fill="currentColor" />
+            <path
+              d="M6.5 17.5C9.5 13.5 13 10.5 17 8.5"
+              stroke="#183E32"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-name">EatSmart</span>
+      </a>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="/" data-download-link>Get the app</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container not-found-wrap">
+    <section class="not-found-card" aria-labelledby="not-found-title">
+      <span class="eyebrow">404 · Page Not Found</span>
+      <h1 id="not-found-title">This aisle is empty.</h1>
+      <p>
+        The page you’re looking for doesn’t exist or may have moved. Head back to the
+        EatSmart home page or grab the Android app directly.
+      </p>
+      <div class="not-found-actions">
+        <a class="btn btn-primary" href="/">Back to EatSmart</a>
+        <a class="btn btn-secondary" href="/" data-download-link>Download EatSmart</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>EatSmart</strong>
+        <span>Grocery receipt &amp; nutrition companion.</span>
+      </div>
+      <p class="footer-copy">© <span id="year">2026</span> EatSmart.</p>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>

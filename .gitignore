@@ -56,3 +56,7 @@ backend/*/logs/*
 
 # Monitoring
 monitoring/__pycache__/
+
+# Firebase
+.firebase/
+firebase-debug.log*
