@@ -37,22 +37,32 @@ flowchart LR
 
 | Home & Monthly Spend | OCR Scan & Item Review |
 | :---: | :---: |
-| ![EatSmart App Home](./docs/images/app-home.png) | ![EatSmart Scan & Review](./docs/images/app-scan-review.png) |
+| <img src="./docs/images/app-home.png" alt="EatSmart App Home" width="220" /> | <img src="./docs/images/app-scan-review.png" alt="EatSmart Scan & Review" width="220" /> |
 | *Saved receipts ledger and current month's INR spend.* | *On-device ML Kit OCR capture and mandatory editable item review.* |
 
 | Nutrition Score & Allergen Alerts | Weekly & Monthly Reports |
 | :---: | :---: |
-| ![EatSmart Nutrition Score](./docs/images/app-nutrition-score.png) | ![EatSmart Reports](./docs/images/app-reports.png) |
+| <img src="./docs/images/app-nutrition-score.png" alt="EatSmart Nutrition Score" width="220" /> | <img src="./docs/images/app-reports.png" alt="EatSmart Reports" width="220" /> |
 | *Per-100g nutrition breakdown, USDA match alternatives, and allergen flags.* | *Score trends, spending shares, and nutrition coverage.* |
 
 ### Monitoring Dashboard (`monitoring/`)
 
 Unified **`EatSmart Monitoring`** Metabase dashboard with 4 tabs (`LLM Cost & Reliability`, `Product Usage`, `Products & Nutrition`, `Pipeline Quality`):
 
-| LLM Cost & Reliability | Product Usage | Products & Nutrition |
-| :---: | :---: | :---: |
-| ![Metabase LLM Cost & Reliability Tab](./docs/images/monitoring-llm-usage.png) | ![Metabase Product Usage Tab](./docs/images/monitoring-product_usage.png) | ![Metabase Products & Nutrition Tab](./docs/images/monitoring-products_nutrients.png) |
-| *LLM calls, latency, token breakdown, and spend (`01_llm_cost.sql`).* | *DAU/WAU, processing funnel, and scan activity (`02_product_usage.sql`).* | *Categories, health buckets, spend, and unmatched items (`03_products.sql`).* |
+| LLM Cost & Reliability |
+| :---: |
+| ![Metabase LLM Cost & Reliability Tab](./docs/images/monitoring-llm-usage.png) |
+| *LLM calls, latency, token breakdown, and spend (`01_llm_cost.sql`).* |
+
+| Product Usage |
+| :---: |
+| ![Metabase Product Usage Tab](./docs/images/monitoring-product_usage.png) |
+| *DAU/WAU, processing funnel, and scan activity (`02_product_usage.sql`).* |
+
+| Products & Nutrition |
+| :---: |
+| ![Metabase Products & Nutrition Tab](./docs/images/monitoring-products_nutrients.png) |
+| *Categories, health buckets, spend, and unmatched items (`03_products.sql`).* |
 
 ### Landing Page (`landing/`)
 
