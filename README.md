@@ -8,10 +8,10 @@
 
 | Component | Path | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **Mobile App** | [`app/`](./app) | Expo SDK 57, React Native, TypeScript, ML Kit OCR, Firebase Auth | Built with Expo |
+| **Mobile App** | [`app/`](./app) | Expo SDK 57, React Native, TypeScript, ML Kit OCR, Firebase Auth | Android APK ([Latest Release](https://github.com/shri29s/EatSmart/releases/latest/download/eatsmart.apk)) |
 | **Backend API** | [`backend/`](./backend) | FastAPI, Python 3.12, SQLAlchemy, Alembic, Groq, USDA API | Deployed on **Vercel** + **Neon Postgres** |
 | **Monitoring** | [`monitoring/`](./monitoring) | Metabase, PostgreSQL (`metabase_db`), SQL Dashboards | Ready to deploy (`metabase_db` → **Neon**) |
-| **Landing Page** | [`landing/`](./landing) | HTML5, CSS3, Vanilla JS | Ready to deploy (Vercel / Netlify / GitHub Pages) |
+| **Landing Page** | [`landing/`](./landing) | HTML5, CSS3, Vanilla JS | Deployed on **Firebase Hosting** ([eatsmart-29.web.app](https://eatsmart-29.web.app)) |
 
 ---
 
@@ -79,8 +79,10 @@ EatSmart/
 │   ├── sql/                # Read-only role script (`metabase_ro.sql`)
 │   ├── docker-compose.yml  # Local Metabase + local Postgres (`metabase_db`)
 │   └── docker-compose.neon.yml # Metabase backed by Neon (`metabase_db`)
-├── landing/                # Static marketing website (`index.html`, `styles.css`, `script.js`)
-├── docs/images/            # Screenshot placeholders for README
+├── landing/                # Static marketing website (`index.html`, `404.html`, `styles.css`, `script.js`, `screenshots/`)
+├── docs/images/            # App, monitoring, and landing page screenshots
+├── firebase.json           # Firebase Hosting config (serves `landing/`)
+├── .firebaserc             # Firebase project alias (`eatsmart-29`)
 └── README.md
 ```
 
@@ -188,7 +190,10 @@ docker compose -f docker-compose.neon.yml up -d
 
 ### 4. Landing Page (`landing/`)
 
-A lightweight, zero-build static landing page (`index.html`, `styles.css`, `script.js`).
+A lightweight, zero-build static landing page (`index.html`, `404.html`, `styles.css`, `script.js`) live at **[https://eatsmart-29.web.app](https://eatsmart-29.web.app)**.
+
+- **Download URL:** Configured in one place via `DOWNLOAD_URL` in [`landing/script.js`](./landing/script.js) and applied to all `[data-download-link]` buttons.
+- **Latest Android APK:** [Download from GitHub Releases](https://github.com/shri29s/EatSmart/releases/latest/download/eatsmart.apk)
 
 **Preview locally:**
 ```bash
@@ -197,8 +202,11 @@ python -m http.server 8080
 ```
 Open `http://localhost:8080`.
 
-**Deploy:**
-Point **Vercel**, **Netlify**, or **Cloudflare Pages** directly at the `landing/` directory (no build command required, output directory `.`).
+**Deploy (Firebase Hosting):**
+Configured via [`firebase.json`](./firebase.json) and [`.firebaserc`](./.firebaserc) at the repository root (`"public": "landing"`). Deploy manually from the root with:
+```bash
+firebase deploy --only hosting
+```
 
 ---
 
